@@ -220,3 +220,28 @@ Some aspects of Srv Survey can be controlled by sending a local message in game,
 ### Valid at any time
 
 `.kill` Immediately closes Srv Survey.
+
+
+## Coming soon
+
+### When bio scanning
+
+`+<name>` Add a named tracker for your current location, you may add 4 locations per name. The locations are ordered by distance, closest on the left.
+
+> The name can be any single word. If the word is the first 3 letters of a genus, the full genus name will be used. Eg: `+tus` will add a tracker for `Tussock`, `+bac` for `Bacterium`. This applies to the following commands too.
+
+`-<name>` Remove the closest tracked location with that name.
+
+`=<name>` Remove the furthest tracked location with that name.
+
+`--<name>` Remove all tracked locations by that name.
+
+`---` Remove all tracked locations from all groups. This is good cleaning up when leaving or arriving at a planet. 
+
+### Landscape signal surveying
+
+Commands to help those participating in Canonn's Landscape signal expedition (https://canonn.science/codex/landscape-expedition/):
+
+`.submit <extra notes>` Opens the Canonn Landscape signal survey form (https://canonn.fyi/landscape_report), pre-populated based on the number of planets you have FSS'd or DSS'd.
+
+`.nextSystem` If you have reserved a block of systems to survey via (https://canonn.fyi/landscape_reservations), this will retrieve the next system reserved for your commander. It will display the name in the bottom left corner and copy it into the clipboard.
