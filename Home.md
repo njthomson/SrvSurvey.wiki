@@ -236,7 +236,7 @@ Some aspects of Srv Survey can be controlled by sending a local message in game,
 
 `--<name>` Remove all tracked locations by that name.
 
-`---` Remove all tracked locations from all groups. This is good cleaning up when leaving or arriving at a planet. 
+`---` Remove all tracked locations from all groups. This is good for cleaning up when leaving or arriving at a planet. 
 
 ### Landscape signal surveying
 
