@@ -53,6 +53,8 @@ Upon landing, disembarking or launching the SRV a second panel will appear on th
 
 # Surveying Guardian Ruins
 
+**See Srv Survey in action [with this video](https://photos.onedrive.com/share/A8DE3BF2C01304C4!312081?cid=A8DE3BF2C01304C4&authkey=!AOxR529bMUZbMmw&ithint=video&e=RZA90Y).**
+
 The goal for surveying Guardian Ruins is to measure site and Relic Tower headings, plus record which specific Items and Relic Towers are present or missing. Srv Survey triggers from in-game actions to capture survey data so you do not need to put down your game controller, hotas, etc. This works by toggling cockpit mode or switching between fire-groups.
 
 **IMPORTANT**: It is necessary that you have **3 fire-groups** defined for your Ship or SRV. It does not matter what devices they control, simply that they exist.
