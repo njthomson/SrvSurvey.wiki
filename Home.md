@@ -150,15 +150,13 @@ When you are close to a landable body an overlay will appear showing distance an
 
 # Spherical searching
 
-On occasion there is need or desire to visit all systems within soem distance of a given system. Use the button `Sphere limit` on the main window to establish a central system and distance:
+On occasion there is need or desire to visit all systems within some distance of a given system. Use the button `Sphere limit` on the main window to establish a central system and distance:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/25884008-1345-44c0-aee9-58b7de58f0ff)
 
-Once active an overlay will appear top right in the Gal Map measuring distances from that central system to the targetted system, green if within the distance or red if not:
+Once active an overlay will appear top right in the Gal Map measuring distances from that central system to the targetted system, showing green if within the distance or red if not:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/56e7ee83-d9af-4d16-a57b-86601b5b2787)
-
-Note: Elite Dangerous only writes the **next** system to journal files, hence Srv Survey can only measure distance to 1st system in a route. If you target a system 2 or more jumps away, Srv Survey will only know about the 1st jump.
 
 
 # Screenshot conversions:
