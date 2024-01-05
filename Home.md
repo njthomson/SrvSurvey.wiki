@@ -13,11 +13,9 @@ The application works by analyzing journal files written by the game when played
 
 Srv Survey is distributed two ways:
 
-- An unsigned build is available through [GitHub releases](https://github.com/njthomson/SrvSurvey/releases), updated frequently. Simply download the .zip file and run `setup.exe`. You may need to manually uninstall a previous version, but you will not lose your prior settings or surveys.
+- **(Recommended)** An official signed build is available through [the Windows App Store](https://www.microsoft.com/store/productId/9NGT6RRH6B7N). This is updated less often but with higher quality.
 
-- An official signed build is available through [the Windows App Store](https://www.microsoft.com/store/productId/9NGT6RRH6B7N). This is updated less often, when new features are ready or critical bugs are fixed.
-
-Srv Survey is not related to [EDMC](https://github.com/EDCD/EDMarketConnector/wiki) (Elite Dangerous Market Connector) and is not installed as one of its plugins.
+- An unsigned build is available through [GitHub releases](https://github.com/njthomson/SrvSurvey/releases), updated frequently. Simply download the .zip file and run `setup.exe`. You will need to manually uninstall a previous version, but you will not lose your prior settings or surveys.
 
 
 # General usage:
