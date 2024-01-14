@@ -73,7 +73,7 @@ These are all the overlay windows and when they appear:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/5a13ed2f-4911-456b-b417-f6143556b2b1)
 
-- `PlotPriorScans` Appears when near a planet that Canonn has data of bio signals. Default location is left middle.
+- `PlotPriorScans` Appears when near a planet where Canonn has data of bio signals. Default location is left middle.
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/8f8e178d-cfd2-4f19-9a18-da1a07b428a6)
 
