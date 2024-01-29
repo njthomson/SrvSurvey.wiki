@@ -1,8 +1,8 @@
 # The basic POI
 
-As of build `1.1.0.25` it is possible to add new POI to he map, not previously known to SrvSurvey. These are stored locally and will need to be submitted with the `Share your discovered data` button on the table window.
+As of build `1.1.0.25` it is possible to add new POI to the map, not previously known to SrvSurvey. These are stored locally and will need to be submitted with the `Share your discovered data` button on the table window.
 
-To add a new POI, simply stand on top of it in your suite and send an in game message `.add <thing>` there the thing can be any of the terms below. If you make a mistake simply send `.remove`. These new POI will be named `x1`, `x2`, etc and show automatically as _"present"_. It is not possible to mark them as absent or empty, they should be removed if not actively present. You can measure the heading of new relic towers just like existing ones.
+To add a new POI, simply stand on top of it in your suit and send an in game message `.add <thing>` where *thing* can be any of the terms below. If you make a mistake simply send `.remove`. These new POI will be named `x1`, `x2`, etc, and show automatically as _"present"_. It is not possible to mark them as absent or empty, they should be removed if not actively present. You can measure the heading of new relic towers just like existing ones.
 
 - casket
 - orb
@@ -22,7 +22,8 @@ Some items have a tendency to roll out of their starting position - you should s
 
 # Directional POI
 
-Pylons and Component Towers require you be facing a particular direction before typing `.add pylon` or `.add component`. I recommend switching weapon or tool right before sending the message, as this makes the game update the location and heading that is read by SrvSurvey.
+Pylons and Component Towers require you be facing a particular direction before typing `.add pylon` or `.add component`. For best results switch weapon or tool right before sending the message - this makes the game update the location and heading that is read by SrvSurvey.
+
 
 ## Adding Pylons
 
@@ -35,7 +36,6 @@ When adding pylons it is important to face the same direction as needed to shoot
 
 ## Adding Component Towers
 
-When adding Component Towers, you want to stand in the 2nd highest part, facing the highest such that the edge in front of you is perpendicular to your feet:
+When adding Component Towers, you want to stand on the 2nd highest part, facing the highest such that the edge in front of you is perpendicular to your feet:
 
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/2bf332fc-ea55-4f29-a3b5-dfdfdcc2ca58)
-
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/71606fbb-7ab7-4630-80e2-674697ae0c26)
