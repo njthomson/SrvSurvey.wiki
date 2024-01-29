@@ -1,6 +1,6 @@
 # The basic POI
 
-As of build `1.1.0.25` it is possible to add new POI to the map, not previously known to SrvSurvey. These are stored locally and will need to be submitted with the `Share your discovered data` button on the table window.
+As of build `1.1.0.26` it is possible to add new POI to the map, not previously known to SrvSurvey. These are stored locally and will need to be submitted with the `Share your discovered data` button on the table window.
 
 To add a new POI, simply stand on top of it in your suit and send an in game message `.add <thing>` where *thing* can be any of the terms below. If you make a mistake simply send `.remove`. These new POI will be named `x1`, `x2`, etc, and show automatically as _"present"_. It is not possible to mark them as absent or empty, they should be removed if not actively present. You can measure the heading of new relic towers just like existing ones.
 
