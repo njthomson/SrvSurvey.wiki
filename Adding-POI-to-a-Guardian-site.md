@@ -24,7 +24,7 @@ Some items have a tendency to roll out of their starting position - you should s
 
 Pylons and Component Towers require you be facing a particular direction before typing `.add pylon` or `.add component`. I recommend switching weapon or tool right before sending the message, as this makes the game update the location and heading that is read by SrvSurvey.
 
-## Adding pylons
+## Adding Pylons
 
 When adding pylons it is important to face the same direction as needed to shoot the lights to activate it:
 
