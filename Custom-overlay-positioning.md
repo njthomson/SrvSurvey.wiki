@@ -53,7 +53,7 @@ These are all the overlay windows and when they appear:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/c3c80173-d53e-43dd-ba45-bba3e90ed7ca)
 
-- `PlotFSS` When performing FSS of a system. Default location is right top.
+- `PlotFSS` When performing FSS of a system. Default location is center top.
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/d683cb62-cac4-4b99-9e2b-0f8453cc3a17)
 
