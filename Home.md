@@ -127,7 +127,7 @@ When you are satisfied you are aiming correctly - toggle **suit shields** twice,
 From the main window `Ruins map` button you can view any of your previous surveys, or see the template of all items for each type of ruins.
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/f870fd65-3cbf-4a28-aeb7-0d5e73e30c71)
 
-From the button `All Guardian Ruins` you can see a table of all 507 known Guardian Ruins, sorted by distance from your current location or any other known star system.
+From the button `All Guardian Sites` you can see a table of 512 known Guardian Ruins, 155 Structures and 30 Beacons, sorted by distance from your current location or any other known star system.
 
 The table can be sorted by clicking column headers, and filtered by arbitrary text, site types or which sites you have visited:
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/a9e9bf63-30b5-4ff1-96a4-3d4e28105e90)
