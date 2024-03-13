@@ -23,8 +23,8 @@ SrvSurvey is distributed two ways:
 SrvSurvey uses various overlay windows that will appear automatically at suitable times, like when arriving at Guardian Ruins or when scanning for biological signals, and will close automatically when no longer useful. These can be disabled individually in settings if specific ones are not wanted.
 
 **For the most common uses of SrvSurvey, see:**
-- **[Organic Scanning](../Organic-Scanning)**
-- **[Surveying Guardian Sites](../Surveying-Guardian-Sites)**
+- **[Organic Scanning](./Organic-Scanning)**
+- **[Surveying Guardian Sites](./Surveying-Guardian-Sites)**
 
 The main window of SrvSurvey is not really the interesting part but provides access to the features below. It otherwise shows a brief summary of your game status and can be safely ignored. It is worth looking in Settings once in a while as there are further abilities in there not enabled by default.
 
