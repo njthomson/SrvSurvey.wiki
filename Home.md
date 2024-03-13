@@ -37,7 +37,7 @@ On the main window:
 
 - Set the central system for Spherical searching via `Sphere limit` button, see Spherical searches.
 
-- View a table of all known Guardian Ruins, Structures and Beacons via `All Guardian Sites` [see details here](./Surveying-Guardian-Sites#finding-ruins-and-structures), or view survey maps from specific sites via `Survey Maps`[see details here](./Surveying-Guardian-Sites#reviewing-surveys).
+- View a table of all known Guardian Ruins, Structures and Beacons via `All Guardian Sites` [see details here](./Surveying-Guardian-Sites#finding-ruins-and-structures), or view survey maps from specific sites via `Survey Maps`[see details here] (./Surveying-Guardian-Sites#reviewing-surveys).
 
 - See which logs are needed for Ram Tah missions, [see details here](./Ram-Tah-Missions)
 
