@@ -1,12 +1,12 @@
 # Surveying Guardian Ruins
 
-**See SrvSurvey in action [with this video](https://photos.onedrive.com/share/A8DE3BF2C01304C4!312081?cid=A8DE3BF2C01304C4&authkey=!AOxR529bMUZbMmw&ithint=video&e=RZA90Y).**
+**Whilst a little out dated, see SrvSurvey in action [with this video](https://photos.onedrive.com/share/A8DE3BF2C01304C4!312081?cid=A8DE3BF2C01304C4&authkey=!AOxR529bMUZbMmw&ithint=video&e=RZA90Y).**
 
 The goal for surveying Guardian Ruins is to measure site and Relic Tower headings, plus record which specific Items and Relic Towers are present or missing. SrvSurvey triggers from in-game actions to capture survey data so you do not need to put down your game controller, hotas, etc. This works by toggling cockpit mode or switching between fire-groups.
 
-**IMPORTANT**: It is necessary that you have **3 fire-groups** defined for your Ship or SRV. It does not matter what devices they control, simply that they exist.
+> **IMPORTANT**: It is necessary that you have **3 fire-groups** defined for your Ship or SRV. It does not matter what devices they control, simply that they exist.
 
-**WARNING**: It is highly recommended to keep the landing gear **down** whilst surveying. Accidentally hitting boost so close the ground is usually a terminal and expensive mistake.
+> **WARNING**: It is highly recommended to keep the landing gear **down** whilst surveying. Accidentally hitting boost so close the ground is usually a terminal and expensive mistake.
 
 ## Measuring Site headings:
 
@@ -79,7 +79,7 @@ The table can be sorted by clicking column headers, and filtered by arbitrary te
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/a987cb61-9c79-4022-b388-796e6b559fbb)
 
-Right click a row for more options, such as copying the system name/co-ordinates, to view the survey map for that specific site, or open the folder with screenshots for that body (requires SrvSurvey to be processing screenshots, [see more details here]()).
+Right click a row for more options, such as copying the system name/co-ordinates, to view the survey map for that specific site, or open the folder with screenshots for that body (requires SrvSurvey to be processing screenshots, [see more details here](../#screenshot-conversions)).
 
 # Reviewing Surveys
 
