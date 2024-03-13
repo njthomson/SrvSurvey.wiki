@@ -96,4 +96,6 @@ These are all the overlay windows and when they appear:
 
     ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/a7ffdcdd-20c0-428f-876e-d03f22197c63)
 
-- `PlotTrackTarget` Appears when near a planet if you have set target lat/long co-ordinates. Default location is left or center top.
+- `PlotTrackTarget` Appears when near a planet if you have set target lat/long co-ordinates. Default location is left of center top.
+
+    ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/b73266a2-3382-45df-bb84-092d924ab1d3)
