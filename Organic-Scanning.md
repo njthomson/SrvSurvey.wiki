@@ -1,6 +1,6 @@
 # Organic scanning:
 
-When approaching a planet or moon with biological signals, a summary panel will appear top center after you perform a DSS, or automatically if this particular body has been scanned before and Canonn has known signals. The overlay shows a count, the names of biological organisms detected and how many you have analyzed. Items in orange have been scanned, items in blue have not been scanned.
+When approaching a planet or moon with biological signals, a summary panel will appear top center after you perform a DSS. It may appear automatically if the current body was scanned by other cmdr's previously and is tracked by Canonn - [see more details about this below](#prior-scans-tracked-by-canonn). The overlay shows a count, the names of biological organisms detected and how many you have analyzed. Items in orange have been scanned, items in blue have not been scanned.
 
 Upon the first scan with the Genetic Sampler tool, the summary changes to show the name of the current biological signal, filled circles for how many scans have been completed and most importantly, how far a player needs to travel for the next sample with sufficient genetic diversity:
 
@@ -28,7 +28,7 @@ When using the Composition Scanner from a ship, the location tracked will be **t
 
 ## Messaging Commands 
 
-Tracked locations can also be added and removed by sending in-game messages, with a plus or minus and a name. The name can be any single word, eg: `+ valley` and will have a default radius of 50m. If the name is the first 3 letters of an organism - the full genus name and relevant distance will be used. Eg: `+ bac` tracks a location called "Bacterium" with a radius of 500m. See the table below for the full set of known organisms and their distances.
+Tracked locations can also be added and removed by sending in-game messages, with a plus or minus and a name. The name can be any single word, eg: `+ valley` and will have a default radius of 50m. If the name is the first 3 letters of an organism - the full genus name and relevant distance will be used. Eg: `+ bac` tracks a location called "Bacterium" with a radius of 500m. See [the table](#genus-prefixes-and-distances) below for the full set of known organisms and their distances.
 
 Supported commands are:
 
@@ -71,8 +71,20 @@ Supported commands are:
 
 ## Prior Scans Tracked By Canonn
 
-If the current body has known bio signals tracked by Canonn, SrvSurvey shows these in two ways. 
+If the current body has known bio signals tracked by Canonn, SrvSurvey shows these in two ways:
+- An overlay shown whilst flying and in Orbital Cruise
+- Once on the ground it will show extra dithered circles in the radar. These can be small or the relevant size for the organism depending on this a setting:
 
+> Note: These are the locations of the cmdr when they scanned the organism, not the organism itself. Scans from the ship based Composition Scanner are likely to be a little distance from the organism itself.
 
-there are extra circles showing the location of prior scans. These are the locations of the cmdr's at the they scanned the organism, not the organism itself. Scans from the ship based Composition Scanner are likely to be a little distance from the organism itself.
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/b0e45b89-b1b7-418d-8c7a-fa117cf7dd13)
+
+### Navigating to Prior Scans
+
+Flying to specific ground locations from orbit can be tricky without the visual guides from the game. To help reach prior scan locations from Canonn, an overlay is shown on the left side showing a table of known organisms, ordered by their scan rewards, with a heading and distance to each location. 
+- Locations are ordered by distance, closest on the left.
+- To highlight closer locations, those far away are dimmed.
+- Whilst in Orbital Cruise the closest heading changes colour:
+    - Blue if within 30° if your current heading
+    - Red if behind
 
