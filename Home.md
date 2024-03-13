@@ -25,6 +25,7 @@ SrvSurvey uses various overlay windows that will appear automatically at suitabl
 **For the most common uses of SrvSurvey, see:**
 - **[Organic Scanning](./Organic-Scanning)**
 - **[Surveying Guardian Sites](./Surveying-Guardian-Sites)**
+- **[Ram Tah Missions](./Ram-Tah-Missions)**
 
 The main window of SrvSurvey is not really the interesting part but provides access to the features below. It otherwise shows a brief summary of your game status and can be safely ignored. It is worth looking in Settings once in a while as there are further abilities in there not enabled by default.
 
