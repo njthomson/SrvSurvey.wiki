@@ -42,6 +42,32 @@ Supported commands are:
 
 `---` Remove all tracked locations from all groups. This is good for cleaning up when leaving or arriving at a planet. 
 
+### Genus Prefixes and Distances
+
+| Prefix | Genus | Distance |
+|--------|-----------------|----------|
+| `ale` | Aleoida | 150m |
+| `bac` | Bacterium | 500m |
+| `cac` | Cactoida | 300m |
+| `cly` | Clypeus | 150m |
+| `con` | Concha | 150m |
+| `ele` | Electricae | 1000m |
+| `fon` | Fonticulua | 500m |
+| `fru` | Frutexa | 150m |
+| `fum` | Fumerola | 100m |
+| `fun` | Fungoida | 300m |
+| `oss` | Osseus | 800m |
+| `rec` | Recepta | 150m |
+| `str` | Stratum | 500m |
+| `tub` | Tubus | 800m |
+| `tus` | Tussock | 200m |
+| `amp` | Amphora Plant | 100m |
+| `ane` | Anemone | 100m |
+| `bar` | Bark Mounds | 100m |
+| `bra` | Brain Tree | 100m |
+| `cry` | Crystalline Shards | 100m |
+| `sin` | Sinuous Tubers | 100m |
+
 
 ## Prior Scans Tracked By Canonn
 
