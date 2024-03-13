@@ -19,7 +19,7 @@ Use the **Composition Scanner** from your ship or SRV to capture a location. Thi
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/8ac8e13a-ab7c-48e1-bd7a-434c7081893c)
 
-When using the Composition Scanner from a ship, the location tracked will be **the ship's location** not the location of the organism itself. Technically it's the location of the cmdr within the ship, hence ships like the Anaconda will track locations further back as the cockpit is set further back. For best results, it is recommended to hover over the organism up close:
+When using the Composition Scanner from a ship, the location tracked will be **the ship's location** not the location of the organism itself. Technically it's the location of the cmdr within the ship, hence ships like the Anaconda will track locations further back as the cockpit is set further back. For best results, it is recommended to scan whilst hovering up close over the organism:
 
 > Note: Using the Composition Scanner from ships can sometimes be tricky, especially if the organism is small or the ship is wobbling about. Read on to learn about commands to track locations in these cases.
 
@@ -71,8 +71,8 @@ Supported commands are:
 
 ## Prior Scans Tracked By Canonn
 
-If the current body has known bio signals tracked by Canonn, SrvSurvey shows these in two ways:
-- An overlay shown whilst flying and in Orbital Cruise
+If the current body has known bio signals tracked by Canonn, SrvSurvey uses these in two ways:
+- An overlay shown whilst flying and in Orbital Cruise, [see below](#navigating-to-prior-scans)
 - Once on the ground it will show extra dithered circles in the radar. These can be small or the relevant size for the organism depending on this a setting:
 
 > Note: These are the locations of the cmdr when they scanned the organism, not the organism itself. Scans from the ship based Composition Scanner are likely to be a little distance from the organism itself.
@@ -81,10 +81,15 @@ If the current body has known bio signals tracked by Canonn, SrvSurvey shows the
 
 ### Navigating to Prior Scans
 
-Flying to specific ground locations from orbit can be tricky without the visual guides from the game. To help reach prior scan locations from Canonn, an overlay is shown on the left side showing a table of known organisms, ordered by their scan rewards, with a heading and distance to each location. 
+Flying to specific ground locations from orbit can be tricky without visual guides from the game. To help reach prior scan locations from Canonn, an overlay is shown on the left side showing a table of known organisms (ordered by their scan rewards) with a heading and distance to each location. 
 - Locations are ordered by distance, closest on the left.
-- To highlight closer locations, those far away are dimmed.
-- Whilst in Orbital Cruise the closest heading changes colour:
-    - Blue if within 30° if your current heading
-    - Red if behind
+- To highlight closer locations, those further than 1000km are dimmed. They are highlighted if within 150m.
+- Whilst in Orbital Cruise or Glide the leftmost (closest) heading changes colour:
+    - Blue: within +/- 30° of your current heading
+    - Red: location is behind you
+- Leftmost is an attitude indicator with the **approx** angle of attack needed to reach the closest location. The colours mean:
+    - Blue: ideal angle of descent is between 30° and 50°
+    - Red: angle is greater than 60° and too steep for Orbital Glide
+    - Hidden if location is too far away, the angle is less than 10° or altitude is below 500m
 
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/96abc89a-edf4-4923-89cd-379ee0144fe5)
