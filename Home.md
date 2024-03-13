@@ -29,7 +29,7 @@ SrvSurvey uses various overlay windows that will appear automatically at suitabl
 
 The main window of SrvSurvey is not really the interesting part but provides access to the features below. It otherwise shows a brief summary of your game status and can be safely ignored. It is worth looking in Settings once in a while as there are further abilities in there not enabled by default.
 
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/dc4eb608-cbb5-4f30-8b53-5eee563a0c51)
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/b31e4456-68dd-4f1d-816d-2da75eaaa846)
 
 On the main window:
 
@@ -37,9 +37,9 @@ On the main window:
 
 - Set the central system for Spherical searching via `Sphere limit` button, see Spherical searches.
 
-- View a table of all known Guardian Ruins via `All Guardian Ruins`, or survey maps from specific sites via `Ruins Maps`.
+- View a table of all known Guardian Ruins, Structures and Beacons via `All Guardian Sites` [see details here](./Surveying-Guardian-Sites#finding-ruins-and-structures), or view survey maps from specific sites via `Survey Maps`[see details here](./Surveying-Guardian-Sites#reviewing-surveys).
 
-- Switch between showing ruins maps or aerial screenshot assistance.
+- See which logs are needed for Ram Tah missions, [see details here](./Ram-Tah-Missions)
 
 - In settings, Screenshot conversions, [see details below](#screenshot-conversions).
 
