@@ -48,8 +48,6 @@ There is a 4th overlay showing a brief summary of all Guardian sites in the curr
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/5a13ed2f-4911-456b-b417-f6143556b2b1)
 
-(Note: the plan is that logs needing items you do not have will show in red, but this is not yet implemented)
-
 
 # Searching for sites
 
