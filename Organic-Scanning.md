@@ -1,0 +1,52 @@
+# Organic scanning:
+
+When approaching a planet or moon with biological signals, a summary panel will appear top center after you perform a DSS, or automatically if this particular body has been scanned before and Canonn has known signals. The overlay shows a count, the names of biological organisms detected and how many you have analyzed. Items in orange have been scanned, items in blue have not been scanned.
+
+Upon the first scan with the Genetic Sampler tool, the summary changes to show the name of the current biological signal, filled circles for how many scans have been completed and most importantly, how far a player needs to travel for the next sample with sufficient genetic diversity:
+
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/d91badbc-30f7-4184-bb79-8a349e26d984)
+
+Upon landing, disembarking or launching the SRV a second panel will appear on the right side. This shows distances and directions from prior scans, your ship and your SRV. The circles will change color once you have traveled away far enough from a scan:
+
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/b20670ef-2090-480e-91c6-96beec6dfaaa)
+
+## Tracking signal locations 
+
+Use the **Composition Scanner** from your ship or SRV to capture a location. This is especially helpful when there are multiple organisms close to each other, so you can return to here once you've finished the current organism. Grey circles will be added showing these locations, with distance and headings listed in a table underneath.
+- These circles will be orange if they match the organism you are currently scanning.
+- Table entries highlight the current species whilst you are actively scanning some organism.
+- These circles, and table entries, light up blue with an inner green circle when you return within 150m
+
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/8ac8e13a-ab7c-48e1-bd7a-434c7081893c)
+
+When using the Composition Scanner from a ship, the location tracked will be **the ship's location** not the location of the organism itself. Technically it's the location of the cmdr within the ship, hence ships like the Anaconda will track locations further back as the cockpit is set further back. For best results, it is recommended to hover over the organism up close:
+
+> Note: Using the Composition Scanner from ships can sometimes be tricky, especially if the organism is small or the ship is wobbling about. Read on to learn about commands to track locations in these cases.
+
+
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/533bd9ed-1f81-4fd9-a59d-71fafd14c184)
+
+## Messaging Commands 
+
+Tracked locations can also be added and removed by sending in-game messages, with a plus or minus and a name. The name can be any single word, eg: `+ valley` and will have a default radius of 50m. If the name is the first 3 letters of an organism - the full genus name and relevant distance will be used. Eg: `+ bac` tracks a location called "Bacterium" with a radius of 500m. See the table below for the full set of known organisms and their distances.
+
+Supported commands are:
+
+`+<name>` Add a named tracker for your current location, you may add 4 locations per name. The locations are ordered by distance, closest on the left.
+
+`-<name>` Remove the closest tracked location with that name.
+
+`=<name>` Remove the furthest tracked location with that name.
+
+`--<name>` Remove all tracked locations by that name.
+
+`---` Remove all tracked locations from all groups. This is good for cleaning up when leaving or arriving at a planet. 
+
+
+## Prior Scans Tracked By Canonn
+
+If the current body has known bio signals tracked by Canonn, SrvSurvey shows these in two ways. 
+
+
+there are extra circles showing the location of prior scans. These are the locations of the cmdr's at the they scanned the organism, not the organism itself. Scans from the ship based Composition Scanner are likely to be a little distance from the organism itself.
+
