@@ -71,14 +71,20 @@ When you are satisfied you are aiming correctly - toggle **suit shields** twice,
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/7c1a016f-6d3b-4b32-a500-fb2364adcdb1)
 
 
-# Finding ruins and reviewing surveys
+# Finding Ruins and Structures
 
-From the main window `Ruins map` button you can view any of your previous surveys, or see the template of all items for each type of ruins.
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/f870fd65-3cbf-4a28-aeb7-0d5e73e30c71)
-
-From the button `All Guardian Sites` you can see a table of 512 known Guardian Ruins, 155 Structures and 30 Beacons, sorted by distance from your current location or any other known star system.
+From the button `All Guardian Sites` you can see a table of known Guardian Ruins, Structures and Beacons, sorted by distance from your current location or any other known star system.
 
 The table can be sorted by clicking column headers, and filtered by arbitrary text, site types or which sites you have visited:
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/a9e9bf63-30b5-4ff1-96a4-3d4e28105e90)
 
-Double click a row to view the map for that specific site. Right click a row to copy the system name to the clipboard.
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/a987cb61-9c79-4022-b388-796e6b559fbb)
+
+Right click a row for more options, such as copying the system name/co-ordinates, to view the survey map for that specific site, or open the folder with screenshots for that body (requires SrvSurvey to be processing screenshots, [see more details here]()).
+
+# Reviewing Surveys
+
+From the main window `Survey Maps` button you can view any of your previous surveys, or see the template of all items for each type of ruins. Use the top drop-downs to select specific site types, then specific sites you have visited.
+
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/1a10dc39-4226-4369-90bf-098770cf0da8)
+
+
