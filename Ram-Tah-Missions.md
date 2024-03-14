@@ -1,6 +1,6 @@
 ## Tracking progress
 
-As of build `1.1.0.17` SrvSurvey has new helpers to make the both Ram Tah missions easier. The first is a window tracking your progress against each mission. Click the button "Ram Tah Mission" on the main window to open this.
+SrvSurvey has new helpers to make the both Ram Tah missions easier. The first is a window tracking your progress against each mission. Click the button "Ram Tah Mission" on the main window to open this.
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/f77cc742-2265-4f0c-8223-56bd2c716f2a)
 
