@@ -1,6 +1,11 @@
+SrvSurvey helps with the Ram Tah missions by showing which logs are available at a site, and which items are needed to scan the relevant obelisk:
+
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/ca75140f-a22b-4fd7-9e8d-bac603cd4e4b)
+
+
 ## Tracking progress
 
-SrvSurvey has new helpers to make the both Ram Tah missions easier. The first is a window tracking your progress against each mission. Click the button "Ram Tah Mission" on the main window to open this.
+SrvSurvey also has a window tracking your progress against each mission. Click the button "Ram Tah Mission" on the main window to open this.
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/f77cc742-2265-4f0c-8223-56bd2c716f2a)
 
@@ -18,7 +23,7 @@ There are 3 overlays to help with Ram Tah missions when at a Guardian site:
 
 The top middle overlay shows which obelisk SrvSurvey thinks you are closest too, with the items needed and which log message will be received upon scanning. Items will show in red if they are not currently in your cargo:
 
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/de92327b-2ac4-4cca-9ce4-720bc7fd33b1)
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/ddc7001e-3a08-4e60-9f0a-861fbc5998b2)
 
 
 The left hand map overlay shows which obelisks are active, and will zoom in when you are within ~30m of any obelisks. Active obelisks cast a "glow" on the map to indicate which way they are facing. The color of the glow means the following:
@@ -26,20 +31,20 @@ The left hand map overlay shows which obelisks are active, and will zoom in when
  - White : The obelisk has not been scanned, but you have already acquired the logs it provides - only when either Ram Tah mission is active.
  - Blue: The obelisk has not been scanned. When either Ram Tah mission is active - the obelisk provides a log you have not yet acquired.
 
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/7b1fb742-664b-461d-aee5-bdb4192b350b)
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/92ef850b-62fe-404a-8055-8c48670ea3bb)
 
 When either Ram Tah mission is active, a new right middle overlay will appear showing all of the logs needed at this site, the items needed for them (in red if not in your cargo), and which obelisk can provide it. These will highlight in blue when you are within ~25m of an obelisk.
 
-Here we can see that log History #3 could be scanned from obelisk L01 or N01, but we need to find a Casket first:
+Here on row 3 we can see that log Culture #20 could be scanned from obelisk M02 or R25, but we need to find a Relic first:
 
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/398e84b1-aa40-422f-ad7b-854dd1072141)
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/4d4e0f36-e728-44f3-9431-bf7e68869ff2)
 
 
 This overlay remains visible when looking at the right internal HUD, so you can easily see which items to transfer between the SRV and your ship.
 
-There are a lot of obelisks at some sites and finding your way to each one is not always easy. SrvSurvey can show a line and distance to any active obelisk. Simply send an in game message `.to B20` to target obelisk 20 in the B group. Send just `.to` to clear the current target.
+There are a lot of obelisks at some sites and finding your way to each one is not always easy. SrvSurvey can show a line and distance to any active obelisk. Simply send an in game message `.to G04` to target obelisk 20 in the G group. Send just `.to` to clear the current target.
 
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/b70872ad-0e86-4b69-8bca-df7c59d97f73)
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/21cc6fab-9ffe-4c4c-9a95-6879202571b6)
 
 
 ## System overlay
