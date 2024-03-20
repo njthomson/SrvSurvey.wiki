@@ -21,7 +21,7 @@ The checkboxes will automatically update when scanning an obelisk, and a dotted 
 
 There are 3 overlays to help with Ram Tah missions when at a Guardian site:
 
-The top middle overlay shows which obelisk SrvSurvey thinks you are closest too, with the items needed and which log message will be received upon scanning. Items will show in red if they are not currently in your cargo:
+The top middle overlay shows which obelisk SrvSurvey thinks you are closest too, with the items needed and which log message will be received upon scanning. To help find these items, the dot colour matches the dot on the left hand map. Items will show in red if they are not currently in your cargo:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/ddc7001e-3a08-4e60-9f0a-861fbc5998b2)
 
