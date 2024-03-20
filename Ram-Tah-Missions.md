@@ -31,7 +31,7 @@ The left hand map overlay shows which obelisks are active, and will zoom in when
  - White : The obelisk has not been scanned, but you have already acquired the logs it provides - only when either Ram Tah mission is active.
  - Blue: The obelisk has not been scanned. When either Ram Tah mission is active - the obelisk provides a log you have not yet acquired.
 
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/92ef850b-62fe-404a-8055-8c48670ea3bb)
+![image](https://github.com/njthomson/SrvSurvey/assets/3903773/9bd49734-fc11-4fd4-b858-15fc9284a151)
 
 When either Ram Tah mission is active, a new right middle overlay will appear showing all of the logs needed at this site, the items needed for them (in red if not in your cargo), and which obelisk can provide it. These will highlight in blue when you are within ~25m of an obelisk.
 
