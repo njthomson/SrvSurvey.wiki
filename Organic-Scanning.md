@@ -2,6 +2,9 @@
 
 When approaching a planet or moon with biological signals, a summary panel will appear top center after you perform a DSS. It may appear automatically if the current body was scanned by other cmdr's previously and is tracked by Canonn - [see more details about this below](#prior-scans-tracked-by-canonn). The overlay shows a count, the names of biological organisms detected and how many you have analyzed. Items in orange have been scanned, items in blue have not been scanned.
 
+![bio-trackers](https://github.com/njthomson/SrvSurvey/assets/3903773/327b8435-30ef-4fa1-8646-88b651b9d15b)
+
+
 Upon the first scan with the Genetic Sampler tool, the summary changes to show the name of the current biological signal, filled circles for how many scans have been completed and most importantly, how far a player needs to travel for the next sample with sufficient genetic diversity:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/d91badbc-30f7-4184-bb79-8a349e26d984)
