@@ -9,9 +9,8 @@ SrvSurvey has a number of overlays to help explorers out in the black:
 - [Galaxy Map Preview](#Galaxy-Map-Preview) - displays minimal information from EDSM about the next hop and final destination.
 - [FSD Jump Info](#FSD-Jump-Info) - shows extended information about the next system when FSD jumping.
 
-All overlays can be disabled individually in settings.
 
-## Body Info
+# Body Info
 
 Shows a concise summary about the current body. Appears in the top-left when the current destination is a body in the current system or some POI on a body. It will be visible when in the System Map, when DSS'ing a body or when in super-cruise or orbital-glide around a body.
 
@@ -24,7 +23,7 @@ There are 3 further settings:
 - Hide when within 200ly of Sol. As this is primarily an exploration feature, it can be tiresome to keep seeing it when flitting around inside the bubble. Use this setting to make it stay hidden unless out in the black.
 
 
-## Extended FSS Info
+# Extended FSS Info
 
 Appears top-left when FSS'ing a system, augmenting the existing top-center overlay. Shown in the order they are discovered, this overlay shows:
 - The body type and short name.
@@ -44,7 +43,7 @@ Bodies with a potential scan value under 10k credits are automatically hidden, u
 ![image](https://github.com/user-attachments/assets/70699cbb-5ab1-4d82-b8a6-a3454913ac6d)
 
 
-## Galaxy Map Preview
+# Galaxy Map Preview
 
 Appears top-left when in the Galaxy Map, showing the following for the target destination and next hop of a route:
 - System name
@@ -54,7 +53,7 @@ Appears top-left when in the Galaxy Map, showing the following for the target de
 > This overlay can be disabled by clearing setting "_Show exploration preview in Galaxy Map_". This relies on external data and will not appear if setting "_Download star system, bodies and organic signals data from EDSM, Spansh and Canonn_" is disabled.
 
 
-## FSD Jump Info
+# FSD Jump Info
 
 Appears when charging the FSD for hyper-space and remains until you arrive at the next system. It shows graphical progress against your current route, highlighting scoopable stars and neutron jumps.
 
