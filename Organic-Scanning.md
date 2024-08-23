@@ -1,13 +1,53 @@
 # Organic scanning:
 
-When approaching a planet or moon with biological signals, a summary panel will appear top center after you perform a DSS. It may appear automatically if the current body was scanned by other cmdr's previously and is tracked by Canonn - [see more details about this below](#prior-scans-tracked-by-canonn). The overlay shows a count, the names of biological organisms detected and how many you have analyzed. Items in orange have been scanned, items in blue have not been scanned.
+SrvSurvey helps scanning bio signals in many ways across different overlays. The main benefit is showing exclusion circles, so you know how far to travel to take your next sample. It also shows the credit amount and how many scans are needed, no matter what vehicle you are in. See [far below](#Navigating-to-Prior-Scans) for guidance on finding signals discovered by other cmdrs.
 
 ![bio-trackers](https://github.com/njthomson/SrvSurvey/assets/3903773/327b8435-30ef-4fa1-8646-88b651b9d15b)
+
+## Per system ... :construction: _coming soon_ :construction:
+
+As you discover bodies, eg: when FSS'ing a system, SrvSurvey will predict what species and color variants are likely to be found. These are summarized in a new overlay in the bottom left corner. There is one row for each body, showing the short name, estimated credit rewards and a block for each genus. These blocks will be highlighted yellow if you have not scanned the species or variant before.
+
+![image](https://github.com/user-attachments/assets/e499fd58-4629-4ccc-bdc8-6889fc87ae82)
+
+These blocks will be filled based on the credit values of the predicted species ...
+| Bars | Credits |
+|--|--|
+| 1 | below 3M |
+| 2 | below 7M |
+| 3 | below 12M |
+| 4 | above 12M |
+
+... and these ranges may be tweaked in settings:
+
+![image](https://github.com/user-attachments/assets/9554b74f-dead-45d3-96aa-4026beb88f38)
+
+When predicted species within one genus have different reward values, the minimum value will be rendered as filled bars and the max potential value as outlined bars:
+
+![image](https://github.com/user-attachments/assets/49e80761-7797-4a30-830a-45348ca4c63d)
+
+> NOTE: :t-rex: Predicting species on bodies must account for many factors and can be very challenging. It is likely that SrvSurvey will predict false positives, leading to lower actual rewards than first shown. This is an active area of development that will improve over time _without_ needing to reinstall SrvSurvey :t-rex:
+
+Once you approach a body, this overlay changes with more details for just that body. There is now one row per genus, showing potential species and variants. They will be marked with a filled yellow flag if you have never scanned this before, or an empty yellow flag if you have not scanned it in the current region.
+
+![image](https://github.com/user-attachments/assets/78080213-de56-4bd0-a2ce-c41a86fbcc53)
+
+
+## Per body ...
+
+When approaching a planet or moon with biological signals, a summary panel will appear top center after you perform a DSS. It may appear automatically if the current body was scanned by other cmdr's previously and is tracked by Canonn - [see more details about this below](#prior-scans-tracked-by-canonn). The overlay shows a count, the names of biological organisms detected and how many you have analyzed. Items in orange have been scanned, items in blue have not been scanned.
+
+![image](https://github.com/user-attachments/assets/840934b8-40ec-4565-8905-51350330abf0)
 
 
 Upon the first scan with the Genetic Sampler tool, the summary changes to show the name of the current biological signal, filled circles for how many scans have been completed and most importantly, how far a player needs to travel for the next sample with sufficient genetic diversity:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/d91badbc-30f7-4184-bb79-8a349e26d984)
+
+:construction: _coming soon_ :construction: The image icon shown on the right edge indicates when there are stock images from Canonn for the species. Click the matching button on the main SrvSurvey window, or send an in-game message `.show` to view these stock images. You can click this button and switch between species in that preview window before scanning anything - making it easier to spot each species on the body.
+
+![image](https://github.com/user-attachments/assets/8028545b-a1b5-4668-b9b9-bf5badce1108)
+
 
 Upon landing, disembarking or launching the SRV a second panel will appear on the right side. This shows distances and directions from prior scans, your ship and your SRV. The circles will change color once you have traveled away far enough from a scan:
 
