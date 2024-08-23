@@ -1,6 +1,4 @@
-# :construction: _coming soon_ :construction:
-
-![image](https://github.com/user-attachments/assets/6c00da6c-98cc-432a-a622-c644c7e91a6b)
+:construction: _coming soon_ :construction:
 
 SrvSurvey has a number of overlays to help explorers out in the black:
 
@@ -8,6 +6,8 @@ SrvSurvey has a number of overlays to help explorers out in the black:
 - [Extended FSS Info](#Extended-FSS-Info) - shows data about bodies detected during FSS scans, in the order they are discovered.
 - [Galaxy Map Preview](#Galaxy-Map-Preview) - displays minimal information from EDSM about the next hop and final destination.
 - [FSD Jump Info](#FSD-Jump-Info) - shows extended information about the next system when FSD jumping.
+
+![image](https://github.com/user-attachments/assets/6c00da6c-98cc-432a-a622-c644c7e91a6b)
 
 
 # Body Info
