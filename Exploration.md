@@ -1,7 +1,5 @@
 # :construction: _coming soon_ :construction:
 
-# Exploration overlays
-
 ![image](https://github.com/user-attachments/assets/6c00da6c-98cc-432a-a622-c644c7e91a6b)
 
 SrvSurvey has a number of overlays to help explorers out in the black:
