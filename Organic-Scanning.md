@@ -6,9 +6,9 @@ SrvSurvey helps scanning bio signals in many ways across different overlays. The
 
 ## Per system ... :construction: _coming soon_ :construction:
 
-As you discover bodies, eg: when FSS'ing a system, SrvSurvey will predict what species and color variants are likely to be found. These are summarized in a new overlay in the bottom left corner. There is one row for each body, showing the short name, estimated credit rewards and a block for each genus. These blocks will be highlighted yellow if you have not scanned the species or variant before.
+As you discover bodies, eg: when FSS'ing a system, SrvSurvey will predict what species and color variants are likely to be found. These are summarized in a new overlay in the bottom left corner. There is one row for each body, showing the short name, estimated credit rewards and a block for each genus. These blocks will be highlighted yellow if you have not scanned the species or variant before. Body names will be struck-out once you have scanned everything on them.
 
-![image](https://github.com/user-attachments/assets/e499fd58-4629-4ccc-bdc8-6889fc87ae82)
+![image](https://github.com/user-attachments/assets/45632f3a-adef-4f90-a780-fbe88dae1a0a)
 
 These blocks will be filled based on the credit values of the predicted species ...
 | Bars | Credits |
@@ -28,9 +28,9 @@ When predicted species within one genus have different reward values, the minimu
 
 > NOTE: :t-rex: Predicting species on bodies must account for many factors and can be very challenging. It is likely that SrvSurvey will predict false positives, leading to lower actual rewards than first shown. This is an active area of development that will improve over time _without_ needing to reinstall SrvSurvey :t-rex:
 
-Once you approach a body, this overlay changes with more details for just that body. There is now one row per genus, showing potential species and variants. They will be marked with a filled yellow flag if you have never scanned this before, or an empty yellow flag if you have not scanned it in the current region.
+Once you approach a body, this overlay changes with more details for just that body. There is now one row per genus, showing potential species and variants. They will be marked with a filled yellow flag if you have never scanned this before, or an empty yellow flag if you have not scanned it in the current region. The species/color will be struck-out once you have completed scanning it.
 
-![image](https://github.com/user-attachments/assets/78080213-de56-4bd0-a2ce-c41a86fbcc53)
+![image](https://github.com/user-attachments/assets/4235fd35-0d57-4deb-b8cf-52e49a2290cc)
 
 
 ## Per body ...
