@@ -9,8 +9,6 @@ SrvSurvey has a number of overlays to help explorers out in the black:
 
 ![image](https://github.com/user-attachments/assets/6a72ce20-4b1a-414d-a249-fdbf36f2976b)
 
-![image](https://github.com/user-attachments/assets/6c00da6c-98cc-432a-a622-c644c7e91a6b)
-
 
 # Body Info
 
