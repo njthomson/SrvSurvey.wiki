@@ -20,7 +20,7 @@ It also has a number of overlays to help explorers out in the black:
 
 Shows a concise summary about the current body. Appears in the top-left when the current destination is a body in the current system or some POI on a body. It will be visible when in the System Map, when DSS'ing a body or when in super-cruise or orbital-glide around a body.
 
-![image](https://github.com/user-attachments/assets/52c9df5c-c5f6-48ff-9eda-3370416806a8)
+![image](https://github.com/user-attachments/assets/2e8a9794-f9cb-471f-b07b-5f9affa493be)
 > This overlay can be disabled by clearing setting "_Show body information panel_"
 
 There are 3 further settings:
@@ -66,5 +66,5 @@ Appears when charging the FSD for hyper-space and remains until you arrive at th
 
 If discovered **according to [EDSM.net](https://edsm.net)**, the date/cmdr name and a summary of recent traffic will be shown. A count of bio signals and various ports will be shown if known.
 
-![image](https://github.com/user-attachments/assets/96b1079e-2178-498d-b92b-5dffae9dae28)
+![image](https://github.com/user-attachments/assets/a71abe2b-dc2b-4828-b1f2-b5ce2f1b2bab)
 > This overlay can be disabled by clearing setting "_Show next system summary before FSD jumping_". This relies on external data and will not appear if setting "_Download star system, bodies and organic signals data from EDSM, Spansh and Canonn_" is disabled.
