@@ -32,6 +32,7 @@ Once you approach a body, this overlay changes with more details for just that b
 
 ![image](https://github.com/user-attachments/assets/4235fd35-0d57-4deb-b8cf-52e49a2290cc)
 
+> Note: SrvSurvey tracks which bio signals you've encountered as you find them. It is possible to retro-actively process all game logs, so those filled in flags only appear for things you've really not seen before. In settings, click the button `Scan all old journal files` to make SrvSurvey aware of everything you have discovered in your past.
 
 ## Per body ...
 
@@ -39,7 +40,7 @@ When approaching a planet or moon with biological signals, a summary panel will 
 
 ![image](https://github.com/user-attachments/assets/14a3d82e-9918-4dab-a0fc-3286626d9236)
 
-Upon the first scan with the Genetic Sampler tool, the summary changes to show the name of the current biological signal, filled circles for how many scans have been completed and most importantly, how far a player needs to travel for the next sample with sufficient genetic diversity:
+Upon the first scan with the Genetic Sampler tool, the summary changes to show the name of the current biological signal, filled circles for how many scans have been completed, the credit rewards, and how far a player needs to travel for the next sample with sufficient genetic diversity:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/d91badbc-30f7-4184-bb79-8a349e26d984)
 
