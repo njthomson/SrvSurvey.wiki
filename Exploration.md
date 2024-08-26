@@ -1,6 +1,12 @@
 :construction: _coming soon_ :construction:
 
-SrvSurvey has a number of overlays to help explorers out in the black:
+SrvSurvey tracks a few stats on the main window, letting you know how far you've traveled, an estimate for your exploration data, and how many bodies you've scanned, DSS'd and landed upon along the way.
+
+![image](https://github.com/user-attachments/assets/21b4fb28-f57c-427c-a8c9-6e7262d13d80) 
+
+It also has a number of overlays to help explorers out in the black:
+![361572335-7033cc5b-eae0-401a-a5ff-472c6282e54e](https://github.com/user-attachments/assets/a57cd570-de1e-4cf1-b8bb-1cde23318acf)
+
 
 - [Body Info](#Body-Info) - displays information about a target body.
 - [Extended FSS Info](#Extended-FSS-Info) - shows data about bodies detected during FSS scans, in the order they are discovered.
@@ -10,11 +16,13 @@ SrvSurvey has a number of overlays to help explorers out in the black:
 ![image](https://github.com/user-attachments/assets/6a72ce20-4b1a-414d-a249-fdbf36f2976b)
 
 
+
+
 # Body Info
 
 Shows a concise summary about the current body. Appears in the top-left when the current destination is a body in the current system or some POI on a body. It will be visible when in the System Map, when DSS'ing a body or when in super-cruise or orbital-glide around a body.
 
-![image](https://github.com/user-attachments/assets/a4a2c854-772f-4b57-acff-8d512d376c30)
+![image](https://github.com/user-attachments/assets/52c9df5c-c5f6-48ff-9eda-3370416806a8)
 > This overlay can be disabled by clearing setting "_Show body information panel_"
 
 There are 3 further settings:
@@ -60,5 +68,5 @@ Appears when charging the FSD for hyper-space and remains until you arrive at th
 
 If discovered **according to [EDSM.net](https://edsm.net)**, the date/cmdr name and a summary of recent traffic will be shown. A count of bio signals and various ports will be shown if known.
 
-![image](https://github.com/user-attachments/assets/7033cc5b-eae0-401a-a5ff-472c6282e54e)
+![image](https://github.com/user-attachments/assets/96b1079e-2178-498d-b92b-5dffae9dae28)
 > This overlay can be disabled by clearing setting "_Show next system summary before FSD jumping_". This relies on external data and will not appear if setting "_Download star system, bodies and organic signals data from EDSM, Spansh and Canonn_" is disabled.
