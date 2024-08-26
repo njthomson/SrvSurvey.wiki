@@ -5,8 +5,6 @@ SrvSurvey tracks a few stats on the main window, letting you know how far you've
 ![image](https://github.com/user-attachments/assets/21b4fb28-f57c-427c-a8c9-6e7262d13d80) 
 
 It also has a number of overlays to help explorers out in the black:
-![361572335-7033cc5b-eae0-401a-a5ff-472c6282e54e](https://github.com/user-attachments/assets/a57cd570-de1e-4cf1-b8bb-1cde23318acf)
-
 
 - [Body Info](#Body-Info) - displays information about a target body.
 - [Extended FSS Info](#Extended-FSS-Info) - shows data about bodies detected during FSS scans, in the order they are discovered.
