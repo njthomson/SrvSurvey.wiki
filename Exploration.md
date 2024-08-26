@@ -2,7 +2,7 @@
 
 SrvSurvey tracks a few stats on the main window, letting you know how far you've traveled, an estimate for your exploration data, and how many bodies you've scanned, DSS'd and landed upon along the way.
 
-![image](https://github.com/user-attachments/assets/21b4fb28-f57c-427c-a8c9-6e7262d13d80) 
+![image](https://github.com/user-attachments/assets/fe9cf851-504c-4b6f-abdd-aab31d46962f)
 
 It also has a number of overlays to help explorers out in the black:
 
