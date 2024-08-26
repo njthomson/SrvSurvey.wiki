@@ -35,10 +35,9 @@ Once you approach a body, this overlay changes with more details for just that b
 
 ## Per body ...
 
-When approaching a planet or moon with biological signals, a summary panel will appear top center after you perform a DSS. It may appear automatically if the current body was scanned by other cmdr's previously and is tracked by Canonn - [see more details about this below](#prior-scans-tracked-by-canonn). The overlay shows a count, the names of biological organisms detected and how many you have analyzed. Items in orange have been scanned, items in blue have not been scanned.
+When approaching a planet or moon with biological signals, a summary panel will appear top center after you perform a DSS. The overlay shows a count, the names of biological organisms detected and how many you have analyzed. Items in orange have been scanned, items in blue have not been scanned.
 
-![image](https://github.com/user-attachments/assets/840934b8-40ec-4565-8905-51350330abf0)
-
+![image](https://github.com/user-attachments/assets/14a3d82e-9918-4dab-a0fc-3286626d9236)
 
 Upon the first scan with the Genetic Sampler tool, the summary changes to show the name of the current biological signal, filled circles for how many scans have been completed and most importantly, how far a player needs to travel for the next sample with sufficient genetic diversity:
 
@@ -46,7 +45,7 @@ Upon the first scan with the Genetic Sampler tool, the summary changes to show t
 
 :construction: _coming soon_ :construction: The image icon shown on the right edge indicates when there are stock images from Canonn for the species. Click the matching button on the main SrvSurvey window, or send an in-game message `.show` to view these stock images. You can click this button and switch between species in that preview window before scanning anything - making it easier to spot each species on the body.
 
-![image](https://github.com/user-attachments/assets/8028545b-a1b5-4668-b9b9-bf5badce1108)
+![image](https://github.com/user-attachments/assets/be7fc09e-2746-4fdc-81bd-8931a03d0507)
 
 
 Upon landing, disembarking or launching the SRV a second panel will appear on the right side. This shows distances and directions from prior scans, your ship and your SRV. The circles will change color once you have traveled away far enough from a scan:
