@@ -34,7 +34,7 @@ Appears top-left when FSS'ing a system, augmenting the existing top-center overl
 - Land-able bodies are marked with an `L`
 A count of bodies scanned and total system estimate is shown topmost.
 
-![image](https://github.com/user-attachments/assets/6616fec1-624a-4f20-aa82-2f3ab1244448)
+![image](https://github.com/user-attachments/assets/2d4ffc9c-ebb9-4a22-8603-3b578534de86)
 
 > This overlay can be disabled by clearing setting "_Show exploration values list_".
 
@@ -47,9 +47,10 @@ Bodies with a potential scan value under 10k credits are automatically hidden, u
 
 Appears top-left when in the Galaxy Map, showing the following for the target destination and next hop of a route:
 - System name
-- If undiscovered **according to [EDSM.net](https://edsm.net)**, or how many bodies, the date and cmdr name who first discovered it.
+- If undiscovered **according to [EDSM.net](https://edsm.net)**, or how many bodies, the date and cmdr name who first discovered it
+- If known, how many genus are present
 
-![image](https://github.com/user-attachments/assets/1ea6b831-26fb-47f8-9628-043467afb80d)
+![image](https://github.com/user-attachments/assets/3260fb81-2d7e-430a-baed-982ecd4b5b1f)
 > This overlay can be disabled by clearing setting "_Show exploration preview in Galaxy Map_". This relies on external data and will not appear if setting "_Download star system, bodies and organic signals data from EDSM, Spansh and Canonn_" is disabled.
 
 
@@ -59,5 +60,5 @@ Appears when charging the FSD for hyper-space and remains until you arrive at th
 
 If discovered **according to [EDSM.net](https://edsm.net)**, the date/cmdr name and a summary of recent traffic will be shown. A count of bio signals and various ports will be shown if known.
 
-![image](https://github.com/user-attachments/assets/e0b7cb48-3f47-4fd1-a522-5cd0aee72d7d)
+![image](https://github.com/user-attachments/assets/7033cc5b-eae0-401a-a5ff-472c6282e54e)
 > This overlay can be disabled by clearing setting "_Show next system summary before FSD jumping_". This relies on external data and will not appear if setting "_Download star system, bodies and organic signals data from EDSM, Spansh and Canonn_" is disabled.
