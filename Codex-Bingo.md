@@ -18,7 +18,7 @@ SrvSurvey only knows about what you've scanned whilst it was running. Use the bo
 
 - Right click any node in tree for links to established tools to help you find those missing things.
 
-    ![image](https://github.com/user-attachments/assets/3efb64b3-47e6-4fee-b80c-a1b178221894)
+    ![image](https://github.com/user-attachments/assets/baf2a537-af27-4788-b80d-ea709ce63fb2)
 
 - Toggle between particular galactic regions, or all of them.
 
