@@ -4,7 +4,7 @@ SrvSurvey actively tracks journal entries as you play the game, but it won't nat
 
 ![image](https://github.com/user-attachments/assets/492008b8-9c60-48ce-a8a8-10cde003173a)
 
-- To get started, open **settings** and click the button `Scan old journal files`.
+- To get started, open **settings** and click the button `Scan old journal files`, or use the bottom right menu from [Codex Bingo](Codex-Bingo).
 - Choose which cmdr and date to process from.
 - If you're not sure which date to use, click `Set beginning of time` to use the day before Elite Dangerous was first released.
 
