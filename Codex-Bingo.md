@@ -1,6 +1,6 @@
 :construction: _coming soon_ :construction:
 
-Do you know what you've all scanned? Does it keep you awake at night wondering if you still need to get _Bacterium Acies - Magenta_, or maybe that was _Bacterium Aurasus - Maroon_? Well, worry no more 😄 Inspired by the Canonn Challenge (<https://canonn.science/codex/canonn-challenge/>), SrvSurvey offers **Codex Bingo** - a window showing how many of each scannable thing you've ever found. Click the `Bingo` button on the main window to open:
+Do you know what you've all scanned? Does it keep you awake at night wondering if you still need to get _Bacterium Acies - Magenta_, or maybe that was _Bacterium Aurasus - Maroon_? Well, worry no more 😄 Inspired by the <a href="https://canonn.science/codex/canonn-challenge/" target="_blank">Canonn Challenge</a>, SrvSurvey offers **Codex Bingo** - a window showing how many of each scannable thing you've ever found. Click the `Bingo` button on the main window to open:
 
 ![image](https://github.com/user-attachments/assets/64172847-f697-4827-8728-ea9035ef0e99)
 
