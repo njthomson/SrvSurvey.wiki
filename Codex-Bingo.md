@@ -4,7 +4,7 @@ Do you know what you've all scanned? Does it keep you awake at night wondering i
 
 ![image](https://github.com/user-attachments/assets/64172847-f697-4827-8728-ea9035ef0e99)
 
-SrvSurvey only knows about what you've scanned whilst it was running. Use the bottom right menu to begin scanning all your old journal files, or import your progress directly from the Canonn Challenge:
+SrvSurvey only knows about what you've scanned whilst it was running. Use the bottom right menu to begin [scanning all your old journal files](Old-Journal-Processor), or import your progress directly from the Canonn Challenge:
 
 ![image](https://github.com/user-attachments/assets/c9664e4b-bf36-498d-ad60-7b06c9d2c087)
 
