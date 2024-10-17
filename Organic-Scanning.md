@@ -4,7 +4,7 @@ SrvSurvey helps scanning bio signals in many ways across different overlays. The
 
 ![bio-trackers](https://github.com/njthomson/SrvSurvey/assets/3903773/327b8435-30ef-4fa1-8646-88b651b9d15b)
 
-## Per system ... :construction: _coming soon_ :construction:
+## Per system ...
 
 As you discover bodies, eg: when FSS'ing a system, SrvSurvey will predict what species and color variants are likely to be found. These are summarized in a new overlay in the bottom left corner. There is one row for each body, showing the short name, estimated credit rewards and a block for each genus. These blocks will be highlighted yellow if you have not scanned the species or variant before. Body names will be struck-out once you have scanned everything on them.
 
@@ -28,11 +28,16 @@ When predicted species within one genus have different reward values, the minimu
 
 > NOTE: :t-rex: Predicting species on bodies must account for many factors and can be very challenging. It is likely that SrvSurvey will predict false positives, leading to lower actual rewards than first shown. This is an active area of development that will improve over time _without_ needing to reinstall SrvSurvey :t-rex:
 
-Once you approach a body, this overlay changes with more details for just that body. There is now one row per genus, showing potential species and variants. They will be marked with a filled yellow flag if you have never scanned this before, or an empty yellow flag if you have not scanned it in the current region. The species/color will be struck-out once you have completed scanning it.
+Once you approach a body, this overlay changes with more details for just that body. There is now one row per genus, showing potential species and variants. They will be marked with a filled yellow flag if you have never scanned this before, or an empty yellow flag if you have not scanned it in the current region. The species/variant will be struck-out once you have completed scanning it.
 
 ![image](https://github.com/user-attachments/assets/4235fd35-0d57-4deb-b8cf-52e49a2290cc)
 
 > Note: SrvSurvey tracks which bio signals you've encountered as you find them. It is possible to retro-actively process all game logs, so those filled in flags only appear for things you've really not seen before. In settings, click the button `Scan all old journal files` to make SrvSurvey aware of everything you have discovered in your past.
+
+Should you see a white star-burst icon, that means you have a potential galactic or regional first discovery on your hands. Meaning, no one has discovered that species/variant in that region before. Scanning this will put your name in the Codex in the game for all time.
+
+![image](https://github.com/user-attachments/assets/179c3414-2b99-48c3-a261-a2114f122a55) 
+
 
 ## Per body ...
 
@@ -44,7 +49,7 @@ Upon the first scan with the Genetic Sampler tool, the summary changes to show t
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/d91badbc-30f7-4184-bb79-8a349e26d984)
 
-:construction: _coming soon_ :construction: The image icon shown on the right edge indicates when there are stock images from Canonn for the species. Click the matching button on the main SrvSurvey window, or send an in-game message `.show` to view these stock images. You can click this button and switch between species in that preview window before scanning anything - making it easier to spot each species on the body.
+The image icon shown on the right edge indicates when there are stock images from Canonn for the species. Click the matching button on the main SrvSurvey window, or send an in-game message `.show` to view these stock images. You can click this button and switch between species in that preview window before scanning anything - making it easier to spot each species on the body.
 
 ![image](https://github.com/user-attachments/assets/be7fc09e-2746-4fdc-81bd-8931a03d0507)
 
