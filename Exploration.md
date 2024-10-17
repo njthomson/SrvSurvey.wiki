@@ -1,5 +1,3 @@
-:construction: _coming soon_ :construction:
-
 SrvSurvey tracks a few stats on the main window, letting you know how far you've traveled, an estimate for your exploration data, and how many bodies you've scanned, DSS'd and landed upon along the way.
 
 ![image](https://github.com/user-attachments/assets/fe9cf851-504c-4b6f-abdd-aab31d46962f)
@@ -12,8 +10,6 @@ It also has a number of overlays to help explorers out in the black:
 - [FSD Jump Info](#FSD-Jump-Info) - shows extended information about the next system when FSD jumping.
 
 ![image](https://github.com/user-attachments/assets/6a72ce20-4b1a-414d-a249-fdbf36f2976b)
-
-
 
 
 # Body Info
