@@ -16,7 +16,9 @@ SrvSurvey is distributed two ways:
 
 - **(Recommended)** An official signed build is available through [the Windows App Store](https://www.microsoft.com/store/productId/9NGT6RRH6B7N). This is updated less often but with higher quality.
 
-- An unsigned build is available through [GitHub releases](https://github.com/njthomson/SrvSurvey/releases), updated frequently. Simply download the .zip file and run `setup.exe`. You will need to manually uninstall a previous version, but you will not lose your prior settings or surveys.
+- An unsigned build is available through [GitHub releases](https://github.com/njthomson/SrvSurvey/releases), updated frequently. Simply download the .zip file and run `setup.exe`. You will need to manually uninstall a previous version, but you will not lose your prior settings or surveys. 
+    - Alternatively, you can just unzip and run `SrvSurvey.exe` from anywhere.
+    - Note: some firewall/anti-virus software will block if you attempt to run it from under the Downloads folder.
 
 
 # General usage:
