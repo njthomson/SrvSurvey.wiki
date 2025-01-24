@@ -1,5 +1,7 @@
 SrvSurvey is the sole work of Cmdr **Grinning2001**, started initially as a tool to help survey Guardian ruins that snow-balled into tools to help with exobiology, Guardian structures and Ram Tah missions, then general exploration and mapping human settlements. If you like the tool or have suggestions, give me a shout in [Guardian Science Corps on Discord](https://discord.gg/nEWMqZNBdy) or start a [discussion on GitHub](https://github.com/njthomson/SrvSurvey/discussions). You can even buy me a beer or coffee by [donating through PayPal](https://paypal.me/SrvSurvey).
 
+[See the Wiki](https://github.com/njthomson/SrvSurvey/wiki) to learn more or jump right and [install SrvSurvey](https://github.com/njthomson/SrvSurvey/wiki#installation).
+
 I expect no project with Elite Dangerous is ever truly a solo effort and SrvSurvey is no exception. I am grateful to the Elite Dangerous Community of Developers and their willingness to share code, designs and help fellow engineers, in particular:
 
 - Cmdr **NoFoolLikeOne** - for outstanding service on Canonn APIs. These are the power behind many SrvSurvey features: exobiology, codex images, Codex Bingo, and identifying human settlement types.
