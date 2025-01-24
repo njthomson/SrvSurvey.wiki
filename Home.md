@@ -1,11 +1,17 @@
 # SrvSurvey
 
-SrvSurvey is an independent third-party application for use with [Elite Dangerous](https://www.elitedangerous.com) by [Frontier Developments](https://frontier.co.uk). It provides on-screen assistance when a player is near a planet in the SRV, on foot or in ships. It has 3 main functions:
-- **Organic scans:** Track the location of organic scans and the distance required for the next scan.
+SrvSurvey is an independent third-party application for use with [Elite Dangerous](https://www.elitedangerous.com) by [Frontier Developments](https://frontier.co.uk). It provides on-screen assistance via overlay windows for players across a range of areas:
+- **Exobiology:** Track the location of organic scans and the distance required for the next scan. Track your rewards.
+- **Species predictions:** See what organic signals are likely on planets before you visit them.
 - **Ground target tracking:** Aiming guidance towards latitude/longitude co-ordinates.
-- **Guardian sites:** Track visited areas and the locations of items within Guardian ruins and structures.
+- **Guardian sites:** Track visited areas and the locations of items within Guardian ruins and structures, with interactive maps.
+- **Ram Tah helpers:** See what materials are needed for the Ram Tah missions, with an interactive map to guide you to the right obelisks.
+- **Exploration:** See and track the values of exploration rewards real-time as you scan. Track distances traveled, see planet details outside of the system map.
+- **Search tools:** Guidance for surveying regions of space - spherical around a central point and (🚧coming soon🚧) boxel surveys.
+- **Human settlement maps:** Interactive maps shows the locations of buildings and POIs like the alarm console, data-ports, med and battery packs, and more.
 
-The application works by analyzing journal files written by the game when played on a PC, tracking the location of the player at the time of various events. It uses this information to render overlay windows atop the game, updated in real-time as the player moves about. For the most part the application is fully automatic, players need to start the application and then just play the game. It will remain hidden until triggered by events from the game.
+### How does this all work? 
+Like other 3rd party apps for Elite Dangerous, SrvSurvey works by analyzing journal files written by the game when played on a PC, tracking the location of the player at the time of various events. It uses this information to render overlay windows atop the game, updated in real-time as the player moves about. For the most part the application is fully automatic, players need to start the application and then just play the game. It will remain hidden until triggered by events from the game.
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/50b1f530-e618-4939-bcaf-cf4f88afc936)
 *Overlays for organic scanning*
