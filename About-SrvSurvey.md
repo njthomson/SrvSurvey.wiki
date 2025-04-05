@@ -5,7 +5,7 @@ SrvSurvey is the sole work of Cmdr **Grinning2001**, started initially as a tool
 I expect no project with Elite Dangerous is ever truly a solo effort and SrvSurvey is no exception. I am grateful to the Elite Dangerous Community of Developers and their willingness to share code, designs and help fellow engineers, in particular:
 
 - Cmdr **NoFoolLikeOne** - for outstanding service on Canonn APIs. These are the power behind many SrvSurvey features: exobiology, codex images, Codex Bingo, and identifying human settlement types.
-- Cmdr **Spansh** - because SrvSurvey, like most of our community runs, relies on the search abilities of the of his site.
+- Cmdr **Spansh** - because SrvSurvey, like most of our community relies on the search abilities of his site.
 - Cmdr **MattG** - for his exploration reward formula and inspiring work in BioInsights.
 - Cmdr **Alot** - for sharing Python code from EDTS for encoding/decoding Sector names.
 - The *EliteDangerousRegionMap* project that maps star system co-ordinates to the galactic region.
