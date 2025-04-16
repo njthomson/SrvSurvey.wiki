@@ -1,4 +1,4 @@
-Colonizing the galaxy is much easier using SrvSurvey integrated with https://RavenColonial.com. Once enabled these systems will auto track cargo needed across many projects, whether working solo in groups or using Fleet Carriers. It works best if everyone runs SrvSurvey but for those who aren't there are manual mechanisms available on the website. See https://RavenColonial.com#about for more details.
+Colonizing the galaxy is much easier using SrvSurvey integrated with https://RavenColonial.com. Once enabled these systems will auto track cargo needed across many projects, whether working solo in groups or using Fleet Carriers. It works best if everyone runs SrvSurvey but for those who aren't, most operations can be done [manually on the website](https://RavenColonial.com#about=build).
 
 The primary feature for Colonization in SrvSurvey is a "shopping" overlay, showing what is needed, what you have on your ship and what is already loaded on linked Fleet Carriers:
 
@@ -6,11 +6,11 @@ The primary feature for Colonization in SrvSurvey is a "shopping" overlay, showi
 
 ## The basics
 
-Colonization features can be enabled and access through the giant :construction: `Colonize` button on the main SrvSurvey window. This is how you can view your current build project(s), refresh local data and most importantly - create a new project. There are more options in the `External Data` in Settings.
+Colonization features can be enabled and accessed through the giant :construction: `Colonize` button on the main SrvSurvey window. This is how you can view your current build project(s), refresh local data and most importantly - create a new project. It will light up blue when there is something interesting to do. There are more options in the `External Data` in Settings.
 
-The shopping overlay will appear any time you enter any Commodities Market or when docked at any construction site. If you have key-chords enable, press `ALT`+`S` to force this overlay to appear at any time.
+![image](https://github.com/user-attachments/assets/94a087be-0678-4740-9206-efbe8accd901)
 
-What cargo needs are shown depends on how many projects you have and where you are - more on this in [Working with many Projects](#working-with-many-projects) below.
+The shopping overlay will appear any time you enter any Commodities Market or when docked at any construction site. If you have key-chords enable, press `ALT`+`S` to force this overlay to appear at any time. What cargo needs are shown depends on how many projects you have and where you are, more on this in [Working with many Projects](#working-with-many-projects) below.
 
 
 ## Creating a Project
@@ -30,7 +30,7 @@ If you're not sure about the architect or build type enter `Construction Service
 
 ![image](https://github.com/user-attachments/assets/8ab88ae2-205c-4cda-93ea-84faef3b2cb9)
 
-When ready create hit the `Create` button and the project page on https://ravencolonial.com will open. See [this guidance](https://ravencolonial.com/#about=build) for more details about this page.
+When ready create hit the `Create` button and the project page on https://ravencolonial.com will open. [See guidance about this page](https://ravencolonial.com/#about=build).
 
 
 ## The Shopping Overlay
