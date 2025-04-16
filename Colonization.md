@@ -67,6 +67,7 @@ It is likely you may have multiple projects but you only want to focus on one at
 - When docked at a construction site, from the giant :construction: `Colonize` button on the main SrvSurvey window: use `Set primary` or `Clear primary` as needed.
 - This can also be done on the project's page at https://ravencolonial.com, but be sure to Refresh colonization data afterwards.
 
+Occasionally you may dock at a construction site tracked by other commanders. You will see a message "*⚠️ Not a member of this project*" in such cases, and can open the page for this project from the giant `Colonize` button on the main window.
 
 ## Working with Fleet Carriers
 
