@@ -14,7 +14,7 @@ Colonization features can be enabled and access through the giant :construction:
 
 The shopping overlay will appear any time you enter any Commodities Market or when docked at any construction site. If you have key-chords enable, press `ALT`+`S` to force this overlay to appear at any time.
 
-What cargo needs are shown depends on how many projects you have and where you are - more on this in [xx]() below.
+What cargo needs are shown depends on how many projects you have and where you are - more on this in [Working with many Projects](#working-with-many-projects) below.
 
 
 ## Creating a Project
@@ -46,7 +46,7 @@ Colours and symbols are used to indicate relevant conditions:
 | Column | Condition|
 |--|--|
 | Need | How much of the item is needed
-| FCs | How much of this item are tracked on linked Fleet Carriers, see [Working with Fleet Carriers](#Working+with+Fleet+Carriers) below 
+| FCs | How much of this item are tracked on linked Fleet Carriers, see [Working with Fleet Carriers](#Working-with-Fleet-Carriers) below. This will be hidden when there are no linked FCs.
 | Have | How much of this item is in your ships cargo hold
 
 | UI treatment | Condition|
