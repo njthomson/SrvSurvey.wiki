@@ -1,7 +1,3 @@
-:construction: _more details coming soon_ :construction:
-
-# Colonization with SrvSurvey
-
 Colonizing the galaxy is much easier using SrvSurvey integrated with https://RavenColonial.com. Once enabled these systems will auto track cargo needed across many projects, whether working solo in groups or using Fleet Carriers. It works best if everyone runs SrvSurvey but for those who aren't there are manual mechanisms available on the website. See https://RavenColonial.com#about for more details.
 
 The primary feature for Colonization in SrvSurvey is a "shopping" overlay, showing what is needed, what you have on your ship and what is already loaded on linked Fleet Carriers:
@@ -74,3 +70,4 @@ It is likely you may have multiple projects but you only want to focus on one at
 
 ## Working with Fleet Carriers
 
+:construction: _more details coming soon_ :construction:
