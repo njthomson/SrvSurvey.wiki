@@ -41,13 +41,13 @@ When ready create hit the `Create` button and the project page on https://ravenc
 
 Colours and symbols are used to indicate relevant conditions:
 
-![image](https://github.com/user-attachments/assets/519ae47a-2523-4fd9-8519-ff6473ecfd1c)
-
 | Column | Condition|
 |--|--|
 | Need | How much of the item is needed
 | FCs | How much of this item are tracked on linked Fleet Carriers, see [Working with Fleet Carriers](#Working-with-Fleet-Carriers) below. This will be hidden when there are no linked FCs.
 | Have | How much of this item is in your ships cargo hold
+
+![image](https://github.com/user-attachments/assets/519ae47a-2523-4fd9-8519-ff6473ecfd1c)
 
 | UI treatment | Condition|
 |--|--|
@@ -60,12 +60,14 @@ Colours and symbols are used to indicate relevant conditions:
 
 ## Working with many Projects
 
-The shopping overlay shows different the cargo needs depending on where you are.
+The shopping overlay will show different cargo needs depending on where you are:
 - When docked at a construction site: the overlay will show cargo needs for that specific site, whether it is tracked or not.
-- If in a system with tracked projects: it will show aggregate needs for just that system
-- Otherwise it will show aggregated needs for all projects in all systems
+- If in a system with tracked projects: it will show aggregate needs for just that system, with title "*N local projects:*"
+- Otherwise it will show aggregated needs for all projects in all systems, with title "*N total projects:*"
 
-It is likely you may have multiple projects but you only want to focus on one at time. Marking a project as "Primary" tells SrvSurvey to only show cargo needs for that project.
+![image](https://github.com/user-attachments/assets/e2ff0749-926a-4cd0-a360-4f177b89a1ca)
+
+It is likely you may have multiple projects but you only want to focus on one at time. Marking a project as **primary** tells SrvSurvey to only show cargo needs for that project.
 - When docked at a construction site, from the giant :construction: `Colonize` button on the main SrvSurvey window: use `Set primary` or `Clear primary` as needed.
 - This can also be done on the project's page at https://ravencolonial.com, but be sure to Refresh colonization data afterwards.
 
