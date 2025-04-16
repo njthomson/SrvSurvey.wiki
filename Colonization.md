@@ -14,6 +14,9 @@ Colonization features can be enabled and access through the giant :construction:
 
 The shopping overlay will appear any time you enter any Commodities Market or when docked at any construction site. If you have key-chords enable, press `ALT`+`S` to force this overlay to appear at any time.
 
+What cargo needs are shown depends on how many projects you have and where you are - more on this in [xx]() below.
+
+
 ## Creating a Project
 
 Whilst it is possible to create projects on https://ravencolonial.com it is strongly recommended to create them using SrvSurvey, as it will have access to the `MarketID` and other details from the journal file.
@@ -57,7 +60,15 @@ Colours and symbols are used to indicate relevant conditions:
 
 ## Working with many Projects
 
-Many Commanders will work to build a single project at a time
+The shopping overlay shows different the cargo needs depending on where you are.
+- When docked at a construction site: the overlay will show cargo needs for that specific site, whether it is tracked or not.
+- If in a system with tracked projects: it will show aggregate needs for just that system
+- Otherwise it will show aggregated needs for all projects in all systems
+
+It is likely you may have multiple projects but you only want to focus on one at time. Marking a project as "Primary" tells SrvSurvey to only show cargo needs for that project.
+- When docked at a construction site, from the giant :construction: `Colonize` button on the main SrvSurvey window: use `Set primary` or `Clear primary` as needed.
+- This can also be done on the project's page at https://ravencolonial.com, but be sure to Refresh colonization data afterwards.
+
 
 ## Working with Fleet Carriers
 
