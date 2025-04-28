@@ -37,22 +37,36 @@ When ready create hit the `Create` button and the project page on https://ravenc
 
 Colours and symbols are used to indicate relevant conditions:
 
-| Column | Condition|
+| Column | Description |
 |--|--|
 | Need | How much of the item is needed
-| FCs | How much of this item are tracked on linked Fleet Carriers, see [Working with Fleet Carriers](#Working-with-Fleet-Carriers) below. This will be hidden when there are no linked FCs.
-| Have | How much of this item is in your ships cargo hold
+| FCs | How much of this item is stored on linked Fleet Carriers, see [Working with Fleet Carriers](#Working-with-Fleet-Carriers) below. This will be hidden when there are no linked FCs.
+| Ship | How much of this item is in your ships cargo hold
 
 ![image](https://github.com/user-attachments/assets/519ae47a-2523-4fd9-8519-ff6473ecfd1c)
 
-| UI treatment | Condition|
+| UI treatment | Description |
 |--|--|
-| Red with ❌ | Needed items are not sold in the current market place
-| Blue | Your ship has this item in cargo
-| Green with ✔️ | Your ship has the required amount in cargo
+| Dim with ❌ | When docked: these items are not sold in the current market place
+| Trailing ✔️ | Your ship, or linked FCs, have enough in cargo
+| Green | Your ship has the required amount in cargo
 | Green with ✋ | Your ship has an excess in cargo
-| Green with +N | Linked Fleet Carriers have an excess of this item
-| Red with -N | Linked Fleet Carriers are short by this amount
+
+
+## Colonization settings
+
+There are a few setting to optimize how SrvSurvey processes and displays data for Colonization. They can be found in the `External Data` tab.
+
+| Setting | Description |
+|--|--|
+| Enable colonization features | Enable or disable all Colonization features
+| Track cargo at linked Fleet carriers | Uncheck if you do not want to track cargo bought, sold or transferred at linked Fleet Carriers
+| Show Fleet Carrier aggregate counts | Show/hide the `FCs` column in the shopping overlay
+| Share column with ship cargo counts | Reduces overlay width by showing FC numbers in the same column as Ship cargo, rendered in darker colours. If ship has item in cargo, that will be rendered instead
+| Show delta vs sum | Suppose you need 200 Steel and FCs have 150 or 225. Check this to see `-50` or `+25`
+| Highlight with 🏁 if ship can load enough on FCs | When docked, highlights if your ship can hold sufficient quantities of an item so that FCs would have enough
+| Collapse cargo groups when enough on FCs | Reduces overlay height by collapsing groups when FCs have enough of all those items
+
 
 ## Working with many Projects
 
