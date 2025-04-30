@@ -90,4 +90,18 @@ Occasionally you may dock at a construction site tracked by other commanders. Yo
 
 ## Working with Fleet Carriers
 
-:construction: _more details coming soon_ :construction:
+Using a Fleet Carrier to stock up on necessary commodities is an obvious choice for efficiently building new colonies. SrvSurvey and https://ravencolonial.com make this process much more efficient by linking Fleet Carriers to projects and showing the sum of their cargo in the shopping overlay and project pages.
+
+- On the shopping overlay, Fleet Carrier cargo counts will be red when insufficient quantities have been collected.
+- This changes to green once there is enough and makes a ✔️ show next to the commodity name.
+- Use setting `Show delta vs sum` to toggle between showing the sum of cargo on Fleet Carriers, or the difference between that and how much is needed.
+- Use setting `Highlight with 🏁 if ship can load enough on FCs` to show that difference when you ship could purchase enough to be done.
+
+![image](https://github.com/user-attachments/assets/7d833849-95d2-411a-a351-434193609d9d)
+
+> **Note: :t-rex: Journal files do not reveal how much cargo is stored on Fleet Carriers unless those items are for marked for sale** :t-rex:
+
+Cargo quantities will be tracked relative by SrvSurvey as cargo is bought, sold or transferred from Fleet Carriers. As you get started please use links to your carrier on https://ravencolonial.com to establish which cargo items are already stored.
+
+  ![image](https://github.com/user-attachments/assets/c159ae7e-6590-4718-ac21-504089ce741f)
+
