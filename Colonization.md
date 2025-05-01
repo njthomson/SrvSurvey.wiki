@@ -52,7 +52,7 @@ Colours and symbols are used to indicate relevant conditions with cargo items so
 |--|--|
 | Dim with ❌ | When docked: these items are not sold in the current market place
 | Trailing ✔️ | Your ship or linked FCs have enough in cargo
-| Railing ✋ | Your ship has an excess in cargo
+| Trailing ✋ | Your ship has an excess in cargo
 | Green text | Your ship has the required amount in cargo
 
 
