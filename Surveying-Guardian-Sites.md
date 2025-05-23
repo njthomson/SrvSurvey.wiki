@@ -84,7 +84,7 @@ The table can be sorted by clicking column headers, and filtered by arbitrary te
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/a987cb61-9c79-4022-b388-796e6b559fbb)
 
-Right click a row for more options, such as copying the system name/co-ordinates, to view the survey map for that specific site, or open the folder with screenshots for that body (requires SrvSurvey to be processing screenshots, [see more details here](../#screenshot-conversions)).
+Right click a row for more options, such as copying the system name/co-ordinates, to view the survey map for that specific site, or open the folder with screenshots for that body (requires SrvSurvey to be processing screenshots, [see more details here](https://github.com/njthomson/SrvSurvey/wiki#screenshot-conversions)).
 
 # Reviewing Surveys
 
