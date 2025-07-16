@@ -18,7 +18,7 @@ The shopping overlay will appear any time you enter any Commodities Market or wh
 
 ## Creating a Project
 
-Whilst it is possible to create projects on https://ravencolonial.com it is better to create them using SrvSurvey, as has access to important details from the journal file.
+Whilst it's possible to create projects on https://ravencolonial.com it's better to create them using SrvSurvey as it has access to important details from journal files.
 
 To begin you must be docked at a construction site. Choose `New project ...` from the giant :construction: `Colonize` button on the main SrvSurvey window and the following will appear:
 
