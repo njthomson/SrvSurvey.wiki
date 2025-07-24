@@ -9,12 +9,12 @@ SrvSurvey helps searching regions of space with 2 tools, accessed from the `Sear
 
 # Spherical Searches
 
-yadada
+TODO: write this guidance
 
 # Boxel Searches
 
-yadada
+TODO: write this guidance
 
 ## Auto Copy
 
-yadada
+TODO: write this guidance
