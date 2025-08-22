@@ -11,7 +11,7 @@ SrvSurvey also has a window tracking your progress against each mission. Click t
 
 The checkboxes will automatically update when scanning an obelisk, and a dotted border will appear when you are within ~25m of an active obelisk. Obelisks may be close together at some sites and you may need to position your SRV to trigger the right one, or you can manually check the boxes. You can tell which obelisk SrvSurvey thinks is closest from the overlays shown below.
 
-> Note: SrvSurvey uses the `MaterialCollected` journal entry, however these will not happen for cmdrs have filled up their quota of Guardian data materials, made obvious in game by "Unable to receive data! Storage full" messages. If this happens: clicking the `Toggle obelisk` button or sending an in-game message `.os` (for obelisk scanned) triggers the same behaviour as when SrvSurvey auto-detects a scan.
+> Note: SrvSurvey uses the `MaterialCollected` journal entry, however these will not happen for cmdrs that have filled up their quota of Guardian data materials, made obvious in game by "Unable to receive data! Storage full" messages. If this happens: clicking the `Toggle obelisk` button or sending an in-game message `.os` (for obelisk scanned) triggers the same behaviour as when SrvSurvey auto-detects a scan.
  
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/a43f6b3b-ebc0-4b87-8c22-ceb0bc6f8888)
 
@@ -42,7 +42,7 @@ Here on row 3 we can see that log Culture #20 could be scanned from obelisk M02 
 
 This overlay remains visible when looking at the right internal HUD, so you can easily see which items to transfer between the SRV and your ship.
 
-There are a lot of obelisks at some sites and finding your way to each one is not always easy. SrvSurvey can show a line and distance to any active obelisk. Simply send an in game message `.to G04` to target obelisk 20 in the G group. Send just `.to` to clear the current target.
+There are a lot of obelisks at some sites and finding your way to each one is not always easy. SrvSurvey can show a line and distance to any active obelisk. Simply send an in game message `.to G04` to target obelisk 04 in the G group. Send just `.to` to clear the current target.
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/21cc6fab-9ffe-4c4c-9a95-6879202571b6)
 
