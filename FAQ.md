@@ -6,11 +6,11 @@
 
 This is called "multi boxing" where you run 2 copies of the game on the same PC. SrvSurvey **can** help track progress in each account, but the way to achieve this is not so obvious.
 
-#### Before you begin:
+**Before you begin:**
 - Make sure that setting `Preferred Commander` is set to *"(no preference)"*.
 - Make sure you've used SrvSurvey with each account ***individually*** first.
 
-#### To run twice in parallel:
+**To run twice in parallel:**
 - When you then start a 2nd instance of the game, click this chevron button in the top right corner of the main window:
 
     <img width="238" height="130" alt="image" src="https://github.com/user-attachments/assets/d4790697-038d-4b2b-8ab1-e9171db48d75" />
