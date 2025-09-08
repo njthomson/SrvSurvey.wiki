@@ -22,11 +22,14 @@ Whilst it's possible to create projects on https://ravencolonial.com it's better
 
 To begin you must be docked at a construction site. Choose `New project ...` from the giant :construction: `Colonize` button on the main SrvSurvey window and the following will appear:
 
+> TODO: Update this image
+
 ![image](https://github.com/user-attachments/assets/d3004eca-a3ac-454f-93f6-6c0adce4c480)
 
-- Choose the build type from the drop-down, which will filter orbital or ground sites depending on where you are.
+- If you have existing planned sites in Raven Colonial, you may choose these from the first drop-down. This will pull data from Raven Colonial and mark that site is "building".
+- Otherwise select "None", then choose the build type from the drop-downs below that. You can filter orbital or ground sites depending on where you are.
 - A project name will be suggested but you may change it.
-- The architect name will default to your Commander, but this may not necessarily be correct.
+- The architect name will default the value in Raven Colonial, or your Commander if no value is found.
 - Notes can be any free form text.
 
 If you're not sure about the architect or build type enter `Construction Services` in the game a look at the right hand side: 
