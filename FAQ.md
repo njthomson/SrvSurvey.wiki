@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 1. [Can SrvSurvey run twice in parallel?](#1-can-srvsurvey-run-twice-in-parallel)
 1. [Is there a way to make donations?](#2-is-there-a-way-to-make-donations)
+1. [Errors about Diagnostic counts [2, 2, 2, 2]?](#3-errors-about-diagnostic-counts-2-2-2-2)
 
 ## 1. Can SrvSurvey run twice in parallel?
 
@@ -36,3 +37,26 @@ Thank you 😎
 
 ~ CMDR Grinning2001
 
+## 3. Errors about Diagnostic counts [2, 2, 2, 2]?
+
+If you have installed the Windows App store build and you see an error similar to this (albeit with different numbers):
+
+<img width="473" height="104" alt="image" src="https://github.com/user-attachments/assets/4a958e54-1f1c-4f60-a912-f9d23b159402" />
+
+This can usually be solved by:
+
+- With SrvSurvey not running
+- Create folder `%appdata%\SrvSurvey\SrvSurvey\1.1.0.0\`
+- Restart SrvSurvey
+
+If the problem remains:
+
+- With SrvSurvey not running
+- Delete folder `%appdata%\..\Local\Packages\35333NosmohtSoftware.142860789C73F_p4c193bsm1z5a\LocalCache\Roaming\SrvSurvey\`
+- Restart SrvSurvey
+
+This can also be solved by installing a GitHub build: https://github.com/njthomson/SrvSurvey/releases/
+
+Once fixed this issue never returns.
+
+*(What's really going on here is: the Windows OS knows this is an App store app and for some reason when reading files from `%appdata%\SrvSurvey\SrvSurvey\1.1.0.0` the OS is silently redirecting it to `%appdata%\..\Local\Packages\35333NosmohtSoftware.142860789C73F_p4c193bsm1z5a\LocalCache\Roaming\SrvSurvey`. This is a problem as when SrvSurvey is removed or you start using the GitHub build, your survey data may be lost. SrvSurvey attempts to correct this by creating the right folders automatically, but it does not always work)*
