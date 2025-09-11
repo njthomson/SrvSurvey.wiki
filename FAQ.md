@@ -55,7 +55,7 @@ If the problem remains:
 - Delete folder `%appdata%\..\Local\Packages\35333NosmohtSoftware.142860789C73F_p4c193bsm1z5a\LocalCache\Roaming\SrvSurvey\`
 - Restart SrvSurvey
 
-This can also be solved by installing a GitHub build: https://github.com/njthomson/SrvSurvey/releases/
+This can also be solved by installing and running a GitHub build: https://github.com/njthomson/SrvSurvey/releases/
 
 Once fixed this issue never returns.
 
