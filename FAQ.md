@@ -2,6 +2,7 @@
 1. [Can SrvSurvey run twice in parallel?](#1-can-srvsurvey-run-twice-in-parallel)
 1. [Is there a way to make donations?](#2-is-there-a-way-to-make-donations)
 1. [Errors about Diagnostic counts [2, 2, 2, 2]?](#3-errors-about-diagnostic-counts-2-2-2-2)
+1. [Locked out of your Raven Colonial systems?](#4-locked-out-of-your-raven-colonial-systems)
 
 ## 1. Can SrvSurvey run twice in parallel?
 
@@ -60,3 +61,15 @@ This can also be solved by installing and running a GitHub build: https://github
 Once fixed this issue never returns.
 
 *(What's really going on here is: the Windows OS knows this is an App store app and for some reason when reading files from `%appdata%\SrvSurvey\SrvSurvey\1.1.0.0` the OS is silently redirecting it to `%appdata%\..\Local\Packages\35333NosmohtSoftware.142860789C73F_p4c193bsm1z5a\LocalCache\Roaming\SrvSurvey`. This is a problem as when SrvSurvey is removed or you start using the GitHub build, your survey data may be lost. SrvSurvey attempts to correct this by creating the right folders automatically, but it does not always work)*
+
+
+## 4. Locked out of your Raven Colonial systems?
+
+With Frontier allowing us to change our Commander names, Raven Colonial will now update your systems automatically when you next login. Hit the top/right button, then `Login`
+
+If you changed your Commander name before first logging into Raven Colonial, or you're still blocked in any way - please let me know the following details and I will get you sorted:
+- Old Commander name
+- New Commander name
+- One system name where you are the architect
+
+<img width="786" height="570" alt="image" src="https://github.com/user-attachments/assets/25b5e5f8-6fad-4dc6-bd39-106d1a664deb" />
