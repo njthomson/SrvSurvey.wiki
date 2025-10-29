@@ -3,6 +3,7 @@
 1. [Is there a way to make donations?](#2-is-there-a-way-to-make-donations)
 1. [Errors about Diagnostic counts [2, 2, 2, 2]?](#3-errors-about-diagnostic-counts-2-2-2-2)
 1. [Locked out of your Raven Colonial systems?](#4-locked-out-of-your-raven-colonial-systems)
+1. [Can I change the colours in SrvSurvey?](#5-can-i-change-the-colours-in-SrvSurvey)
 
 ## 1. Can SrvSurvey run twice in parallel?
 
@@ -73,3 +74,24 @@ If you changed your Commander name before first logging into Raven Colonial, or 
 - One system name where you are the architect
 
 <img width="786" height="570" alt="image" src="https://github.com/user-attachments/assets/25b5e5f8-6fad-4dc6-bd39-106d1a664deb" />
+
+
+## 5. Can I change the colours in SrvSurvey?
+
+Yes indeed. SrvSurvey broadly uses orange and light-blue in every overlay, with a darker variant for each. These can be adjusted in Settings. The darker variants are auto-generated when changing the primary or secondary colour:
+
+<img width="175" height="122" alt="image" src="https://github.com/user-attachments/assets/84949666-eca4-4205-899b-2412cefc36c3" />
+
+If you would prefer more control over the colours used, it is possible to manually adjust colours by editing `%appdata%\SrvSurvey\SrvSurvey\1.1.0.0\theme.json` - changes will take effect when you restart SrvSurvey. You can specify the colours in a number of formats:
+
+- Array of four integers representing ARGB values, each in the range 0-255
+- Array of three integers representing RGB values, each in the range 0-255
+- An HTML colour string, eg: "#RRGGBB" or "#RRGGBBAA"
+- A PRIOR named colour. Eg: `colonise.surplus` can use `green` but `yellow` cannot use `bio.gold`:
+
+  <img width="573" height="288" alt="image" src="https://github.com/user-attachments/assets/c67ec6da-1be0-44ed-b3a6-7108272df2e9" />
+
+- A null value means use the colour from the default theme, which can be seen here: https://raw.githubusercontent.com/njthomson/SrvSurvey/refs/heads/main/SrvSurvey/theme.json
+
+
+SrvSurvey has the potential to theme virtually any colour used anywhere but not all locations have been hooked up. If there is a particular overlay you would like to theme differently, [create an issue](https://github.com/njthomson/SrvSurvey/issues/new) with a screenshot and a description of which elements you would like to adjust.
