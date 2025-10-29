@@ -82,7 +82,7 @@ Yes indeed. SrvSurvey broadly uses orange and light-blue in every overlay, with 
 
 <img width="175" height="122" alt="image" src="https://github.com/user-attachments/assets/84949666-eca4-4205-899b-2412cefc36c3" />
 
-If you would prefer more control over the colours used, it is possible to manually adjust colours by editing `%appdata%\SrvSurvey\SrvSurvey\1.1.0.0\theme.json` - changes will take effect when you restart SrvSurvey. You can specify the colours in a number of formats:
+As of build `2.0.7.84` - if you would prefer more control over the colours used, it is possible to manually adjust colours by editing `%appdata%\SrvSurvey\SrvSurvey\1.1.0.0\theme.json` - changes will take effect when you restart SrvSurvey. You can specify the colours in a number of formats:
 
 - Array of four integers representing ARGB values, each in the range 0-255
 - Array of three integers representing RGB values, each in the range 0-255
