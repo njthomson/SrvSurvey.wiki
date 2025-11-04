@@ -1,5 +1,3 @@
-:construction: _coming soon_ :construction:
-
 SrvSurvey actively tracks journal entries as you play the game, but it won't naturally be aware of your activities and discoveries from before or if you forgot to start it. To make SrvSurvey aware of all your activities and discoveries - it is possible to retro-actively scan your old journal files. 
 
 ![image](https://github.com/user-attachments/assets/492008b8-9c60-48ce-a8a8-10cde003173a)
