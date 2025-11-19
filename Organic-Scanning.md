@@ -8,7 +8,7 @@ SrvSurvey helps scanning bio signals in many ways across different overlays. The
 
 As you discover bodies, eg: when FSS'ing a system, SrvSurvey will predict what species and color variants are likely to be found. These are summarized in a new overlay in the bottom left corner. There is one row for each body, showing the short name, estimated credit rewards and a block for each genus. These blocks will be highlighted yellow if you have not scanned the species or variant before. Body names will be struck-out once you have scanned everything on them.
 
-![image](https://github.com/user-attachments/assets/45632f3a-adef-4f90-a780-fbe88dae1a0a)
+<img width="607" height="221" alt="image" src="https://github.com/user-attachments/assets/b6bed0e4-86d8-4289-8667-45e5fc312d7b" />
 
 These blocks will be filled based on the credit values of the predicted species ...
 | Bars | Credits |
@@ -26,13 +26,13 @@ When predicted species within one genus have different reward values, the minimu
 
 ![image](https://github.com/user-attachments/assets/49e80761-7797-4a30-830a-45348ca4c63d)
 
-> NOTE: :t-rex: Predicting species on bodies must account for many factors and can be very challenging. It is likely that SrvSurvey will predict false positives, leading to lower actual rewards than first shown. This is an active area of development that will improve over time _without_ needing to reinstall SrvSurvey :t-rex:
+> NOTE: :t-rex: Predicting species on bodies must account for many factors and can be very challenging. Occasionally SrvSurvey will predict false positives, leading to lower actual rewards than first shown. This is an active area of development that will improve over time _without_ needing to reinstall SrvSurvey :t-rex:
 
-Once you approach a body, this overlay changes with more details for just that body. There is now one row per genus, showing potential species and variants. They will be marked with a filled yellow flag if you have never scanned this before, or an empty yellow flag if you have not scanned it in the current region. The species/variant will be struck-out once you have completed scanning it.
+Once you approach a body this overlay changes with more details for just that body. There is now one row per genus, showing potential species and variants. They will be marked with a filled yellow flag if you have never scanned this before, or an empty yellow flag if you have not scanned it in the galactic current region. The species/variant will be struck-out once you have completed scanning it.
 
 ![image](https://github.com/user-attachments/assets/4235fd35-0d57-4deb-b8cf-52e49a2290cc)
 
-> Note: SrvSurvey tracks which bio signals you've encountered as you find them. It is possible to retro-actively process all game logs, so those filled in flags only appear for things you've really not seen before. In settings, click the button `Scan all old journal files` to make SrvSurvey aware of everything you have discovered in your past.
+> Note: SrvSurvey tracks which bio signals you've encountered as you find them. It is possible to retro-actively process all your game logs so those filled in flags only appear for things you've really not seen before. In settings, click the button `Scan all old journal files` to make SrvSurvey aware of everything you have discovered before.
 
 Should you see a white star-burst icon, that means you have a potential galactic or regional first discovery on your hands. Meaning, no one has discovered that species/variant in that region before. Scanning this will put your name in the Codex in the game for all time.
 
@@ -61,8 +61,8 @@ Upon landing, disembarking or launching the SRV a second panel will appear on th
 ## Tracking signal locations 
 
 Use the **Composition Scanner** from your ship or SRV to capture a location. This is especially helpful when there are multiple organisms close to each other, so you can return to here once you've finished the current organism. Grey circles will be added showing these locations, with distance and headings listed in a table underneath.
-- These circles will be orange if they match the organism you are currently scanning.
-- Table entries highlight the current species whilst you are actively scanning some organism.
+- These circles will be orange if they match the organism you are currently scanning
+- Table entries highlight the current species whilst you are actively scanning some organism
 - These circles, and table entries, light up blue with an inner green circle when you return within 150m
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/8ac8e13a-ab7c-48e1-bd7a-434c7081893c)
@@ -121,11 +121,11 @@ Supported commands are:
 
 If the current body has known bio signals tracked by Canonn, SrvSurvey uses these in two ways:
 - An overlay shown whilst flying and in Orbital Cruise, [see below](#navigating-to-prior-scans)
-- Once on the ground it will show extra dithered circles in the radar. These can be small or the relevant size for the organism depending on this a setting:
-
-> Note: These are the locations of the cmdr when they scanned the organism, not the organism itself. Scans from the ship based Composition Scanner are likely to be a little distance from the organism itself.
+- Once on the ground it will show extra dithered circles in the radar. These can be small or the relevant size for the organism depending on this setting:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/b0e45b89-b1b7-418d-8c7a-fa117cf7dd13)
+
+> Note: These are the locations of the cmdr when they scanned the organism, not the organism itself. Scans from the ship based Composition Scanner are likely to be a little distance from the organism itself.
 
 ### Navigating to Prior Scans
 
@@ -136,7 +136,7 @@ Flying to specific ground locations from orbit can be tricky without visual guid
     - Blue: within +/- 30° of your current heading
     - Red: location is behind you
 - Leftmost is an attitude indicator with the **approx** angle of attack needed to reach the closest location. The colours mean:
-    - Blue: ideal angle of descent is between 30° and 50°
+    - Blue: ideal angle of descent is between -30° and -50°
     - Red: angle is greater than 60° and too steep for Orbital Glide
     - Hidden if location is too far away, the angle is less than 10° or altitude is below 500m
 
