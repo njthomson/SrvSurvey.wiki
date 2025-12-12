@@ -34,7 +34,7 @@ The phases identify the names and locations of:
 
 1. **Orbital Installations**
 
-    Most names will be known upfront, but should they be remote they may not show in the left Nav panel. Use the system-map target any that remain in this case. Hit Next once you are confident you have targeted all of them.	
+    Most names will be known upfront, but should they be remote they may not show in the left Nav panel. Use the system-map target any that remain in this case. The tool will move to the next phase automatically once locations are known.
 
 1. **Surface Facilities**
 
@@ -42,7 +42,7 @@ The phases identify the names and locations of:
 
 1. **Orbital Ports**
 
-    Most of these names will be known ahead of time. Like installations, target them in the system-map if not listed in the left nav panel.
+    Most of these names will be known ahead of time. Like installations, target them in the system-map if not listed in the left Nav panel.
 
 ## Final edits and saving
 
@@ -62,7 +62,7 @@ If you do not wish to dock at each and every Odyssey settlement, some can be ide
 
 ## Surface Hubs
 
-Identifying surface hubs is tricky as they cannot be docked at and will start shooting if you approach too close. We can use the economy listed in the left nav panel to identify their build group, which is enough detail for the sake of modeling the system. A visual comparison will be needed to identify the specific build type.
+Identifying surface hubs is tricky as they cannot be docked at and will start shooting if you approach too close. We can use the economy listed in the left Nav panel to identify their build group, which is enough detail for the sake of modeling the system. A visual comparison will be needed to identify the specific build type.
 
 
 ## Odyssey settlements attributes
