@@ -1,3 +1,7 @@
+
+
+
+
 🚧 in progress 🚧
 
 
@@ -40,23 +44,53 @@ The phases identify the names and locations of:
 
 At this point **all** facilities will be listed in the tool and you are free to update any names, build-types or locations. Hit `Submit` to push data to Raven Colonial, or you may hit `Reload` at any point to start over.
 
-## Identifying facility types
+# Identifying facility types
+
+## Odyssey settlements
 
 SrvSurvey can identify Odyssey settlements automatically by triangulating the location and rotation of landing pads relative the settlement origin when docking. This can be done with the tool window open or by docking ahead of time.
 
 If you do not wish to dock at each and every Odyssey settlement, some can be identified by + signs and landing pad sizes. See the table below for more details.
 
-> Whilst not yet supported, it may be possible to identify dockable surface ports using the same technique in future builds.
+## Surface outposts and ports
 
+> Whilst not yet supported, it may be possible to identify dockable surface ports using the same technique as Odyssey settlements in future builds.
 
+## Surface Hubs
 
 Identifying surface hubs is tricky as they cannot be docked at and will start shooting if you approach too close. We can use the economy listed in the left nav panel to identify their build group, which is enough detail for the sake of modeling the system. A visual comparison will be needed to identify the specific build type.
 
 
 ## Odyssey settlements attributes
+Links are to Raven Colonial's [Visual Identification guide](https://ravencolonial.com/vis).
 
-aa | bb | cc
---|--|--
-
-
-
+Settlement type | Colony type | +'s | Small | Medium | Large pads
+----------------|-------------|-----|-------|--------|-----------
+Agriculture #1 | [picumnus](https://ravencolonial.com/#vis=picumnus) | + | 1 | 0 | 1
+Agriculture #2 | [consus](https://ravencolonial.com/#vis=consus) |  | 1 | 0 | 0
+Agriculture #3 | [ceres](https://ravencolonial.com/#vis=ceres) | ++ | 1 | 0 | 1
+Agriculture #4 | [fornax](https://ravencolonial.com/#vis=fornax) | ++ | 2 | 0 | 1
+Agriculture #5 | [annona](https://ravencolonial.com/#vis=annona) | + | 1 | 0 | 0
+Military #1 | [ioke](https://ravencolonial.com/#vis=ioke) |  | 0 | 1 | 0
+Military #2 | [minerva](https://ravencolonial.com/#vis=minerva) | ++ | 2 | 0 | 1
+Military #3 | [polemos](https://ravencolonial.com/#vis=polemos) | + | 1 | 1 | 0
+Military #4 | [bellona](https://ravencolonial.com/#vis=bellona) | + | 1 | 0 | 0
+Military #5 | [enyo](https://ravencolonial.com/#vis=enyo) | + | 1 | 1 | 0
+Extraction #1 | [erebus](https://ravencolonial.com/#vis=erebus) | ++ | 1 | 0 | 1
+Extraction #2 | [orcus](https://ravencolonial.com/#vis=orcus) | + | 1 | 0 | 1
+Extraction #3 | [aerecura](https://ravencolonial.com/#vis=aerecura) | ++ | 0 | 0 | 1
+Extraction #4 | [mantus](https://ravencolonial.com/#vis=mantus) | + | 0 | 1 | 0
+Extraction #5 | [ourea](https://ravencolonial.com/#vis=ourea) |  | 1 | 0 | 0
+Industrial #1 | [fontus](https://ravencolonial.com/#vis=fontus) |  | 1 | 0 | 0
+Industrial #2 | [palici](https://ravencolonial.com/#vis=palici) | ++ | 0 | 0 | 1
+Industrial #3 | [minthe](https://ravencolonial.com/#vis=minthe) | + | 0 | 1 | 0
+Industrial #4 | [metope](https://ravencolonial.com/#vis=meteope) | + | 1 | 0 | 1
+Industrial #5 | [gaea](https://ravencolonial.com/#vis=gaea) | + | 0 | 0 | 1
+High Tech #1 | [chronos](https://ravencolonial.com/#vis=chronos) | ++ | 1 | 0 | 1
+High Tech #2 | [pheobe](https://ravencolonial.com/#vis=pheobe) |  | 1 | 0 | 0
+High Tech #3 | [asteria](https://ravencolonial.com/#vis=asteria) | + | 1 | 0 | 0
+High Tech #4 | [caerus](https://ravencolonial.com/#vis=caerus) | + | 3 | 0 | 0
+Tourist #1 | [fufluns](https://ravencolonial.com/#vis=fufluns) | ++ | 2 | 0 | 2
+Tourist #2 | [aergia](https://ravencolonial.com/#vis=aergia) |  | 0 | 1 | 0
+Tourist #3 | [comus](https://ravencolonial.com/#vis=comus) | + | 2 | 0 | 1
+Tourist #4 | [gelos](https://ravencolonial.com/#vis=gelos) | + | 1 | 0 | 1
