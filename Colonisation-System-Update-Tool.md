@@ -1,7 +1,7 @@
 🚧 in progress 🚧
 
 
-As of build `2.0.8.?` SrvSurvey has an interactive tool to help identify facilities in colonised systems. To launch the tool, from the giant `Colonise` button, hit `Update system...` and it will guide you through various in-game actions whilst actively monitoring journal files to extract as much data as possible.
+As of build `2.0.8.?` SrvSurvey has an interactive tool to help identify facilities in colonised systems. To launch the tool, from the giant `Colonise` button, hit `Update system...` and it will guide you through various in-game actions whilst actively monitoring journal files to extract as much data as possible. The process is by no means perfect but will at least save you needing to manually key in a bunch of station and body names.
 
 <img width="776" height="506" alt="image" src="https://github.com/user-attachments/assets/67cad114-6357-446b-a907-374210080dda" />
 
@@ -68,7 +68,14 @@ If you do not wish to dock at each and every Odyssey settlement, some can be ide
 
 ## Surface Hubs
 
-Identifying surface hubs is tricky as they cannot be docked at and will start shooting if you approach too close. We can use the economy listed in the left Nav panel to identify their build group, which is enough detail for the sake of modeling the system. A visual comparison will be needed to identify the specific build type.
+Identifying surface hubs is tricky as they cannot be docked at and will start shooting if you approach too close. We can use the economy listed in the left Nav panel to identify their build group, which is enough detail for the sake of modeling the system. A visual comparison will be needed to identify the specific build type. You can confirm they are hubs by `Has appropriate landing pads: Docking offline`:
+
+<img width="663" height="317" alt="image" src="https://github.com/user-attachments/assets/fb419deb-05cb-4327-a539-0ab1605b2530" />
+
+Economy | Build-group | Build-types
+--------|-------------|------------
+Refinery | Refinery Hub | Silenus
+High tech | 
 
 
 ## Odyssey settlements attributes
