@@ -6,18 +6,18 @@ As of build `2.0.8.?` SrvSurvey has an interactive tool to help identify facilit
 <img width="776" height="506" alt="image" src="https://github.com/user-attachments/assets/67cad114-6357-446b-a907-374210080dda" />
 
 To use this tool you must:
-- Have permission to update the system on [Raven Colonial](https://ravencolonial.com/sys) - ie: the system is Open or you are the architect)
+- Have permission to update the system on [Raven Colonial](https://ravencolonial.com/sys) - ie: the system is Open or you are the architect
 - Have your Raven Colonial api-key set in SrvSurvey settings, tab: External Data
 
     <img width="355" height="278" alt="image" src="https://github.com/user-attachments/assets/e4f4048b-c242-48fc-bc46-3e93242473ce" />
 
 
 This tool can:
-- Identify the names and locations of all orbital and surface facilities.
-- Determine the types of Odyssey settlements automatically upon docking.
+- Identify the names and locations of all orbital and surface facilities
+- Determine the types of Odyssey settlements automatically upon docking
 
 This tool cannot:
-- Identify the specific build-types of installations, ports or hubs.
+- Identify the specific build-types of installations, ports or hubs
 
 System architects can look up build-types from the in-game demolish or cancel-construction UIs. See [Identifying facility types](#identifying-facility-types) below for tips if you are not the system architect.
 
@@ -29,6 +29,8 @@ System architects can look up build-types from the in-game demolish or cancel-co
 The tool starts by generating fresh journal entries, asking you to fully FSS the system and/or scan the Nav beacon. It will proceed automatically once it detects these in journal files.
 
 Next it runs through the following phases to identify facility names and locations by locking them as your ships destination. This can be done via the left Nav panel or the system map. The tool window will update as you progress.
+
+pic here
 
 The phases identify the names and locations of:
 
@@ -52,9 +54,9 @@ At this point **all** facilities will be listed in the tool and you are free to 
 
 ## Odyssey settlements
 
-SrvSurvey can identify Odyssey settlements automatically by triangulating the location and rotation of landing pads relative the settlement origin when docking. This can be done with the tool window open or by docking ahead of time.
+SrvSurvey can identify Odyssey settlements automatically when docking by triangulating the location and rotation of landing pads relative the settlement origin. This can be done with the tool window open or it will detect if you have docked previously with SrvSurvey running.
 
-If you do not wish to dock at each and every Odyssey settlement, some can be identified by + signs and landing pad sizes. See the table below for more details.
+If you do not wish to dock at each and every Odyssey settlement, some can be identified by + signs and landing pad sizes. See [the table below](#odyssey-settlements-attributes) for more details.
 
 ## Surface outposts and ports
 
@@ -98,3 +100,4 @@ Tourist #1 | [fufluns](https://ravencolonial.com/#vis=fufluns) | ++ | 2 | 0 | 2
 Tourist #2 | [aergia](https://ravencolonial.com/#vis=aergia) |  | 0 | 1 | 0
 Tourist #3 | [comus](https://ravencolonial.com/#vis=comus) | + | 2 | 0 | 1
 Tourist #4 | [gelos](https://ravencolonial.com/#vis=gelos) | + | 1 | 0 | 1
+
