@@ -1,11 +1,16 @@
-
-
-
-
 🚧 in progress 🚧
 
 
-As of build `?.?.?.?` SrvSurvey has an interactive tool to help identify facilities in colonised systems. From the giant `Colonise` button, hit `Update system...` to launch the tool. It will guide you through various in-game actions whilst actively monitoring journal files to extract as much data as possible.
+As of build `2.0.8.?` SrvSurvey has an interactive tool to help identify facilities in colonised systems. From the giant `Colonise` button, hit `Update system...` to launch the tool. It will guide you through various in-game actions whilst actively monitoring journal files to extract as much data as possible.
+
+<img width="776" height="506" alt="image" src="https://github.com/user-attachments/assets/67cad114-6357-446b-a907-374210080dda" />
+
+To use this tool you must:
+- Have permission to update the system on [Raven Colonial](https://ravencolonial.com/sys) - ie: the system is Open or you are the architect)
+- Have your Raven Colonial api-key set in SrvSurvey settings, tab: External Data
+
+    <img width="355" height="278" alt="image" src="https://github.com/user-attachments/assets/e4f4048b-c242-48fc-bc46-3e93242473ce" />
+
 
 This tool can:
 - Identify the names and locations of all orbital and surface facilities.
@@ -14,11 +19,10 @@ This tool can:
 This tool cannot:
 - Identify the specific build-types of installations, ports or hubs.
 
-System architects can look up build-types from the in-game demolish or rename UIs: 
+System architects can look up build-types from the in-game demolish or cancel-construction UIs. See [Identifying facility types](#identifying-facility-types) below for tips if you are not the system architect.
 
-<img width="435" height="166" alt="image" src="https://github.com/user-attachments/assets/3bbe6cf1-7035-4aa4-85b9-28b30ecaa98f" />
+<img width="1047" height="292" alt="image" src="https://github.com/user-attachments/assets/688f573d-dcfc-4eed-bc9f-9da5e854f28c" />
 
-See below for tips if you are not the system architect.
 
 # The identification process
 
