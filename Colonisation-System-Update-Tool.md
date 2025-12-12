@@ -1,7 +1,7 @@
 🚧 in progress 🚧
 
 
-As of build `2.0.8.?` SrvSurvey has an interactive tool to help identify facilities in colonised systems. From the giant `Colonise` button, hit `Update system...` to launch the tool. It will guide you through various in-game actions whilst actively monitoring journal files to extract as much data as possible.
+As of build `2.0.8.?` SrvSurvey has an interactive tool to help identify facilities in colonised systems. To launch the tool, from the giant `Colonise` button, hit `Update system...` and it will guide you through various in-game actions whilst actively monitoring journal files to extract as much data as possible.
 
 <img width="776" height="506" alt="image" src="https://github.com/user-attachments/assets/67cad114-6357-446b-a907-374210080dda" />
 
@@ -14,7 +14,7 @@ To use this tool you must:
 
 This tool can:
 - Identify the names and locations of all orbital and surface facilities
-- Determine the types of Odyssey settlements automatically upon docking
+- Determine the build-types of Odyssey settlements automatically upon docking
 
 This tool cannot:
 - Identify the specific build-types of installations, ports or hubs
@@ -26,25 +26,29 @@ System architects can look up build-types from the in-game demolish or cancel-co
 
 # The identification process
 
-The tool starts by generating fresh journal entries, asking you to fully FSS the system and/or scan the Nav beacon. It will proceed automatically once it detects these in journal files.
+The tool starts by generating fresh journal entries, asking you to fully FSS the system and/or scan the Nav beacon. It will proceed automatically once it detects these.
 
-Next it runs through the following phases to identify facility names and locations by locking them as your ships destination. This can be done via the left Nav panel or the system map. The tool window will update as you progress.
+Next it runs through the following phases to identify facility names and locations by setting them as your ship destination. This is done in the left Nav panel or the system map. The tool window will update as you progress.
 
-pic here
+<img width="1149" height="414" alt="image" src="https://github.com/user-attachments/assets/da69140b-0c89-429a-bb5f-858c9ae0eab3" />
+
+> Note: the game does not update journal files when *clearing* a target destination. To re-target something you must actively select something else and then re-target the location again.
 
 The phases identify the names and locations of:
 
 1. **Orbital Installations**
 
-    Most names will be known upfront, but should they be remote they may not show in the left Nav panel. Use the system-map target any that remain in this case. The tool will move to the next phase automatically once locations are known.
+    Most names will be known upfront, but should they be remote they may not show in the left Nav panel. Use the system-map target any that remain in this case. Items will be removed from the list as they are targeted and the tool will move to the next phase automatically once locations are known.
 
-1. **Surface Facilities**
-
-    These names will not be known ahead of time, but you will see them appear in the tool as you progress. Hit Next once you are confident you have targeted all of them.
+    > Note: The game links some installations with invalid body IDs - these cannot be matched automatically.
 
 1. **Orbital Ports**
 
     Most of these names will be known ahead of time. Like installations, target them in the system-map if not listed in the left Nav panel.
+
+1. **Surface Facilities**
+
+    These names will not be known ahead of time, but you will see them appear in the tool as you progress. Hit Next once you are confident you have targeted all of them.
 
 ## Final edits and saving
 
