@@ -11,12 +11,13 @@ To use this tool you must:
 
     <img width="355" height="278" alt="image" src="https://github.com/user-attachments/assets/e4f4048b-c242-48fc-bc46-3e93242473ce" />
 
-
 This tool can:
-- Identify the names and locations of all orbital and surface facilities
+- Identify the names of orbital ports 
+- Identify the names and locations (parent body) of all other orbital and surface facilities
 - Determine the build-types of Odyssey settlements automatically upon docking
 
 This tool cannot:
+- Identify the location (parent body) for orbital ports
 - Identify the specific build-types of installations, ports or hubs
 
 System architects can look up build-types from the in-game demolish or cancel-construction UIs. See [Identifying facility types](#identifying-facility-types) below for tips if you are not the system architect.
@@ -62,6 +63,14 @@ SrvSurvey can identify Odyssey settlements automatically when docking by triangu
 
 If you do not wish to dock at each and every Odyssey settlement, some can be identified by + signs and landing pad sizes. See [the table below](#odyssey-settlements-attributes) for more details.
 
+## Orbital Outposts
+
+TBD ...
+
+## Orbital Ports
+
+TBD ...
+
 ## Surface outposts and ports
 
 > Whilst not yet supported, it may be possible to identify dockable surface ports using the same technique as Odyssey settlements in future builds.
@@ -74,41 +83,43 @@ Identifying surface hubs is tricky as they cannot be docked at and will start sh
 
 Economy | Build-group | Build-types
 --------|-------------|------------
-Refinery | Refinery Hub | Silenus
-High tech | 
-
+Refinery | Refinery Hub | [Silenus](https://ravencolonial.com/#vis=silenus)
+High tech | Scientific Hub | [Athena](https://ravencolonial.com/#vis=athena), [Caelus](https://ravencolonial.com/#vis=caelus)
+Colony | Outpost Hub | [Io](https://ravencolonial.com/#vis=io)
+? | High Tech Hub | Janus
+? | Exploration Hub | Tellus(e)
 
 ## Odyssey settlements attributes
 Links are to Raven Colonial's [Visual Identification guide](https://ravencolonial.com/vis).
 
 Settlement type | Colony type | +'s | Small | Medium | Large pads
 ----------------|-------------|-----|-------|--------|-----------
-Agriculture #1 | [picumnus](https://ravencolonial.com/#vis=picumnus) | + | 1 | 0 | 1
-Agriculture #2 | [consus](https://ravencolonial.com/#vis=consus) |  | 1 | 0 | 0
-Agriculture #3 | [ceres](https://ravencolonial.com/#vis=ceres) | ++ | 1 | 0 | 1
-Agriculture #4 | [fornax](https://ravencolonial.com/#vis=fornax) | ++ | 2 | 0 | 1
-Agriculture #5 | [annona](https://ravencolonial.com/#vis=annona) | + | 1 | 0 | 0
-Military #1 | [ioke](https://ravencolonial.com/#vis=ioke) |  | 0 | 1 | 0
-Military #2 | [minerva](https://ravencolonial.com/#vis=minerva) | ++ | 2 | 0 | 1
-Military #3 | [polemos](https://ravencolonial.com/#vis=polemos) | + | 1 | 1 | 0
-Military #4 | [bellona](https://ravencolonial.com/#vis=bellona) | + | 1 | 0 | 0
-Military #5 | [enyo](https://ravencolonial.com/#vis=enyo) | + | 1 | 1 | 0
-Extraction #1 | [erebus](https://ravencolonial.com/#vis=erebus) | ++ | 1 | 0 | 1
-Extraction #2 | [orcus](https://ravencolonial.com/#vis=orcus) | + | 1 | 0 | 1
-Extraction #3 | [aerecura](https://ravencolonial.com/#vis=aerecura) | ++ | 0 | 0 | 1
-Extraction #4 | [mantus](https://ravencolonial.com/#vis=mantus) | + | 0 | 1 | 0
-Extraction #5 | [ourea](https://ravencolonial.com/#vis=ourea) |  | 1 | 0 | 0
-Industrial #1 | [fontus](https://ravencolonial.com/#vis=fontus) |  | 1 | 0 | 0
-Industrial #2 | [palici](https://ravencolonial.com/#vis=palici) | ++ | 0 | 0 | 1
-Industrial #3 | [minthe](https://ravencolonial.com/#vis=minthe) | + | 0 | 1 | 0
-Industrial #4 | [metope](https://ravencolonial.com/#vis=meteope) | + | 1 | 0 | 1
-Industrial #5 | [gaea](https://ravencolonial.com/#vis=gaea) | + | 0 | 0 | 1
-High Tech #1 | [chronos](https://ravencolonial.com/#vis=chronos) | ++ | 1 | 0 | 1
-High Tech #2 | [pheobe](https://ravencolonial.com/#vis=pheobe) |  | 1 | 0 | 0
-High Tech #3 | [asteria](https://ravencolonial.com/#vis=asteria) | + | 1 | 0 | 0
-High Tech #4 | [caerus](https://ravencolonial.com/#vis=caerus) | + | 3 | 0 | 0
-Tourist #1 | [fufluns](https://ravencolonial.com/#vis=fufluns) | ++ | 2 | 0 | 2
-Tourist #2 | [aergia](https://ravencolonial.com/#vis=aergia) |  | 0 | 1 | 0
-Tourist #3 | [comus](https://ravencolonial.com/#vis=comus) | + | 2 | 0 | 1
-Tourist #4 | [gelos](https://ravencolonial.com/#vis=gelos) | + | 1 | 0 | 1
+Agriculture #1 | [Picumnus](https://ravencolonial.com/#vis=picumnus) | + | 1 | 0 | 1
+Agriculture #2 | [Consus](https://ravencolonial.com/#vis=consus) |  | 1 | 0 | 0
+Agriculture #3 | [Ceres](https://ravencolonial.com/#vis=ceres) | ++ | 1 | 0 | 1
+Agriculture #4 | [Fornax](https://ravencolonial.com/#vis=fornax) | ++ | 2 | 0 | 1
+Agriculture #5 | [Annona](https://ravencolonial.com/#vis=annona) | + | 1 | 0 | 0
+Military #1 | [Ioke](https://ravencolonial.com/#vis=ioke) |  | 0 | 1 | 0
+Military #2 | [Minerva](https://ravencolonial.com/#vis=minerva) | ++ | 2 | 0 | 1
+Military #3 | [Polemos](https://ravencolonial.com/#vis=polemos) | + | 1 | 1 | 0
+Military #4 | [Bellona](https://ravencolonial.com/#vis=bellona) | + | 1 | 0 | 0
+Military #5 | [Enyo](https://ravencolonial.com/#vis=enyo) | + | 1 | 1 | 0
+Extraction #1 | [Erebus](https://ravencolonial.com/#vis=erebus) | ++ | 1 | 0 | 1
+Extraction #2 | [Orcus](https://ravencolonial.com/#vis=orcus) | + | 1 | 0 | 1
+Extraction #3 | [Aerecura](https://ravencolonial.com/#vis=aerecura) | ++ | 0 | 0 | 1
+Extraction #4 | [Mantus](https://ravencolonial.com/#vis=mantus) | + | 0 | 1 | 0
+Extraction #5 | [Ourea](https://ravencolonial.com/#vis=ourea) |  | 1 | 0 | 0
+Industrial #1 | [Fontus](https://ravencolonial.com/#vis=fontus) |  | 1 | 0 | 0
+Industrial #2 | [Palici](https://ravencolonial.com/#vis=palici) | ++ | 0 | 0 | 1
+Industrial #3 | [Minthe](https://ravencolonial.com/#vis=minthe) | + | 0 | 1 | 0
+Industrial #4 | [Metope](https://ravencolonial.com/#vis=meteope) | + | 1 | 0 | 1
+Industrial #5 | [Gaea](https://ravencolonial.com/#vis=gaea) | + | 0 | 0 | 1
+High Tech #1 | [Chronos](https://ravencolonial.com/#vis=chronos) | ++ | 1 | 0 | 1
+High Tech #2 | [Pheobe](https://ravencolonial.com/#vis=pheobe) |  | 1 | 0 | 0
+High Tech #3 | [Asteria](https://ravencolonial.com/#vis=asteria) | + | 1 | 0 | 0
+High Tech #4 | [Caerus](https://ravencolonial.com/#vis=caerus) | + | 3 | 0 | 0
+Tourist #1 | [Fufluns](https://ravencolonial.com/#vis=fufluns) | ++ | 2 | 0 | 2
+Tourist #2 | [Aergia](https://ravencolonial.com/#vis=aergia) |  | 0 | 1 | 0
+Tourist #3 | [Comus](https://ravencolonial.com/#vis=comus) | + | 2 | 0 | 1
+Tourist #4 | [Gelos](https://ravencolonial.com/#vis=gelos) | + | 1 | 0 | 1
 
