@@ -1,7 +1,4 @@
-🚧 in progress 🚧
-
-
-As of build `2.0.8.?` SrvSurvey has an interactive tool to help identify facilities in colonised systems. To launch the tool, from the giant `Colonise` button, hit `Update system...` and it will guide you through various in-game actions whilst actively monitoring journal files to extract as much data as possible. The process is by no means perfect but will at least save you needing to manually key in a bunch of station and body names.
+As of build `2.0.8.9` SrvSurvey has an interactive tool to help identify facilities in colonised systems. To launch the tool, from the giant `Colonise` button, hit `Update system...` and it will guide you through various in-game actions whilst actively monitoring journal files to extract as much data as possible. The process is by no means perfect but will at least save you needing to manually key in a bunch of station and body names.
 
 <img width="776" height="506" alt="image" src="https://github.com/user-attachments/assets/67cad114-6357-446b-a907-374210080dda" />
 
