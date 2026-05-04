@@ -1,17 +1,67 @@
 # Frequently Asked Questions
-1. [Can SrvSurvey run twice in parallel?](#1-can-srvsurvey-run-twice-in-parallel)
+1. [Can SrvSurvey run twice in parallel?](#1-multi-boxing-or-can-srvsurvey-run-twice-in-parallel)
 1. [Is there a way to make donations?](#2-is-there-a-way-to-make-donations)
 1. [Errors about Diagnostic counts [2, 2, 2, 2]?](#3-errors-about-diagnostic-counts-2-2-2-2)
 1. [Locked out of your Raven Colonial systems?](#4-locked-out-of-your-raven-colonial-systems)
 1. [Can I change the colours in SrvSurvey?](#5-can-i-change-the-colours-in-SrvSurvey)
 
-## 1. Can SrvSurvey run twice in parallel?
+## 1. Multi-boxing, or can SrvSurvey run twice in parallel?
 
-This is called "multi boxing" where you run 2 copies of the game on the same PC. SrvSurvey **can** help track progress in each account, but the way to achieve this is not so obvious.
+Multi-boxing is where you run 2+ copies of the game on the same PC. SrvSurvey **can** help track progress in each account, but the way to achieve this is not so obvious.
 
 **Before you begin:**
 - Make sure that setting `Preferred Commander` is set to *"(no preference)"*.
-- Make sure you've used SrvSurvey with each account ***individually*** first, with only 1 instance of the game running.
+- Make sure you have used SrvSurvey with each account ***individually*** first, with only 1 instance of the game running.
+
+ℹ️ Using the windows OS `runas` command makes multi-boxing reliable, as it prevents the game from clobbering shared files like *status.json* and *market.json*. It can still be done without it but as each game is going to over-write these files as you play, this can occasionally lead to inaccurate information or overlays temporarily appearing over the wrong game window ℹ️
+
+### ✔ Setting up the `runas` command
+
+> Folder paths below will need to be adjusted for your system.
+
+- Initially you will need to create extra Windows accounts on your PC. This can be done through OS settings but that will want you to tie some email address to it. If you wish to avoid that, run the following in a command console running as admin:
+  ```
+  net user /add <username> <password>
+  ```
+  You won't need to log into your PC with this extra account explicitly, though there's no harm if you do. *(You can close the admin console window after this step)*
+
+- Once the account exists you can invoke the game, SrvSurvey or EDMC, etc from a console window started with the command `runas /user:<username> /savecreds cmd` (The */savecreds* option just means you won't have to key in the password every time). Run this now and use this window for the following steps.
+
+- You should start the game once normally as this new account once to get things initialized. Eg: from that console window run `c:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\EDLaunch.exe`
+
+- This is a good time to adjust game graphics setting from **Fullscreen** to either **Windowed** or **borderless**. You may also want to reduce the rendering quality if you find the game has frame rate issues.
+
+  <img width="808" height="274" alt="image" src="https://github.com/user-attachments/assets/cd670b80-3d62-4589-9226-f4566cea456f" />
+
+- Complete this initialization by running SrvSurvey and start playing the game for a moment. Meaning: from that console window run `d:\SrvSurvey\SrvSurvey.exe` - SrvSurvey may be a bit slow to start up, but will show the Commander name once it is ready.
+
+  You may close SrvSurvey and the game at this point.
+
+- Finally, you should have a convenient way to start up the game as the other account, along with SrvSurvey and any other apps you like to use.
+
+  My preference is to use the following *start-alt.cmd* file to start the game and other apps I want and run as the other user via `runas /user:<username> /savecreds d:\start-alt.cmd`
+```
+@echo off
+start "SrvSurvey" /I "D:\SrvSurvey\SrvSurvey.exe"
+start "EDMC" /I "C:\Program Files (x86)\EDMarketConnector\EDMarketConnector.exe"
+start "ED" /I "D:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\EDLaunch.exe"
+```
+
+  I then create a desktop shortcut to `runas.exe /user:<username> /savecreds d:\start-alt.cmd` to run this easily.
+
+- A final important note: The game launcher won't start the game it if see's another process already running. The answer to that is to use Min-Ed-Launcher from: https://github.com/rfvgyhn/min-ed-launcher *(this is a super useful tool even without multi-boxing)*. My preference is to use the game's launcher for these extra accounts and Min-Ed-Launcher for my primary account, but there any many good combinations of tools to be tried.
+
+### ✔ Using up the `runas` command
+
+Once set up, start the game via the short-cut described above, or just run:
+
+<img width="399" height="206" alt="image" src="https://github.com/user-attachments/assets/32a8072e-5edc-4c7c-b475-276b5412d45d" />
+
+SrvSurvey will attempt to match overlays with the correct game process, but occasionally it gets this wrong. Hit this button then `Float overlays over next window` two or three times until the green box matches the correct game window.
+
+<img width="238" height="130" alt="image" src="https://github.com/user-attachments/assets/d4790697-038d-4b2b-8ab1-e9171db48d75" />
+
+### ⚠ Without using `runas`
 
 **To run twice in parallel:**
 - When you then start a 2nd instance of the game, click this chevron button in the top right corner of the main window:
