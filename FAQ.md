@@ -13,7 +13,7 @@ Multi-boxing is where you run 2+ copies of the game on the same PC. SrvSurvey **
 - Make sure that setting `Preferred Commander` is set to *"(no preference)"*.
 - Make sure you have used SrvSurvey with each account ***individually*** first, with only 1 instance of the game running.
 
-ℹ️ Using the windows OS `runas` command makes multi-boxing reliable, as it prevents the game from clobbering shared files like *status.json* and *market.json*. It can still be done without it but as each game is going to over-write these files as you play, this can occasionally lead to inaccurate information or overlays temporarily appearing over the wrong game window ℹ️
+ℹ️ Using the windows OS `runas` command makes multi-boxing reliable, as it prevents the game from clobbering shared files like *status.json* and *market.json*. Multi-boxing can still be done without this but each game is going to clobber these files as you play, which can lead to inaccurate information or overlays temporarily appearing over the wrong game window ℹ️
 
 ### ✔ Setting up the `runas` command
 
@@ -27,19 +27,19 @@ Multi-boxing is where you run 2+ copies of the game on the same PC. SrvSurvey **
 
 - Once the account exists you can invoke the game, SrvSurvey or EDMC, etc from a console window started with the command `runas /user:<username> /savecreds cmd` (The */savecreds* option just means you won't have to key in the password every time). Run this now and use this window for the following steps.
 
-- You should start the game once normally as this new account once to get things initialized. Eg: from that console window run `c:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\EDLaunch.exe`
+- Start the game as this new account to get things initialized. Eg: from that console window run `c:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\EDLaunch.exe`
 
-- This is a good time to adjust game graphics setting from **Fullscreen** to either **Windowed** or **borderless**. You may also want to reduce the rendering quality if you find the game has frame rate issues.
+- This is a good time to adjust game graphics setting from **Fullscreen** to either **Windowed** or **Borderless**. You may also want to reduce the rendering quality later on if you find the game has frame rate issues.
 
   <img width="808" height="274" alt="image" src="https://github.com/user-attachments/assets/cd670b80-3d62-4589-9226-f4566cea456f" />
 
-- Complete this initialization by running SrvSurvey and start playing the game for a moment. Meaning: from that console window run `d:\SrvSurvey\SrvSurvey.exe` - SrvSurvey may be a bit slow to start up, but will show the Commander name once it is ready.
+- Complete this initialization by running SrvSurvey and start playing the game for a moment. Eg: from that console window run `d:\SrvSurvey\SrvSurvey.exe` - SrvSurvey may be a bit slow to start up, but will show the Commander name once it is ready.
 
   You may close SrvSurvey and the game at this point.
 
 - Finally, you should have a convenient way to start up the game as the other account, along with SrvSurvey and any other apps you like to use.
 
-  My preference is to use the following *start-alt.cmd* file to start the game and other apps I want and run as the other user via `runas /user:<username> /savecreds d:\start-alt.cmd`
+  My preference is to use the following *start-alt.cmd* file to start them all via `runas /user:<username> /savecreds d:\start-alt.cmd`
 ```
 @echo off
 start "SrvSurvey" /I "D:\SrvSurvey\SrvSurvey.exe"
@@ -49,7 +49,7 @@ start "ED" /I "D:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\EDL
 
   I then create a desktop shortcut to `runas.exe /user:<username> /savecreds d:\start-alt.cmd` to run this easily.
 
-- A final important note: The game launcher won't start the game it if see's another process already running. The answer to that is to use Min-Ed-Launcher from: https://github.com/rfvgyhn/min-ed-launcher *(this is a super useful tool even without multi-boxing)*. My preference is to use the game's launcher for these extra accounts and Min-Ed-Launcher for my primary account, but there any many good combinations of tools to be tried.
+- ⚠️ A final important note: The game launcher won't start the game it if see's another process already running. The answer to that is to use Min-Ed-Launcher from: https://github.com/rfvgyhn/min-ed-launcher *(this is a super useful tool even without multi-boxing)*. My preference is to use the game's launcher for these extra accounts and Min-Ed-Launcher for my primary account, but there any many good combinations of tools to be tried.
 
 ### ✔ Using up the `runas` command
 
