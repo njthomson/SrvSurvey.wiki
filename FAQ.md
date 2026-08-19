@@ -4,6 +4,8 @@
 1. [Errors about Diagnostic counts [2, 2, 2, 2]?](#3-errors-about-diagnostic-counts-2-2-2-2)
 1. [Locked out of your Raven Colonial systems?](#4-locked-out-of-your-raven-colonial-systems)
 1. [Can I change the colours in SrvSurvey?](#5-can-i-change-the-colours-in-SrvSurvey)
+1. [Missing bodies in Raven Colonial?](#6-missing-bodies-in-raven-colonial)
+
 
 ## 1. Multi-boxing, or can SrvSurvey run twice in parallel?
 
@@ -145,3 +147,48 @@ As of build `2.0.7.86` - if you would prefer more control over the colours used,
 
 
 SrvSurvey has the potential to theme virtually any colour used anywhere but not all locations have been hooked up. If there is a particular overlay you would like to theme differently, [create an issue](https://github.com/njthomson/SrvSurvey/issues/new) with a screenshot and a description of which elements you would like to adjust.
+
+
+## 6. Missing bodies in Raven Colonial?
+
+When planning a system, now that humanity is reached a great distance from Sol, you may occasionally find bodies are missing in Raven Colonial. When a system is unknown to Raven Colonial, it will pull body information automatically once from [Spansh.co.uk](https://spansh.co.uk). *(There is no guarantee Spansh knows about a system necessarily, it only knows what players upload through [EDDN](https://github.com/EDCD/EDDN/blob/master/README.md) - if you are not running an EDDN client such as [EDMC](https://github.com/EDCD/EDMarketConnector/wiki) or [EDDiscovery](https://github.com/EDDiscovery/EDDiscovery/wiki), you are more likely to run into problems like this)*
+
+You can easily view what Spansh has for a system from this link:
+
+<img width="291" height="197" alt="image" src="https://github.com/user-attachments/assets/ec2392fb-496b-4296-a61d-0bb881b04e79" />
+
+When looking at Spansh you want to pay attention to:
+
+<img width="770" height="165" alt="image" src="https://github.com/user-attachments/assets/06f59222-7b24-4ea4-82b1-7f5702eb7a34" />
+
+- The two numbers for bodies - if they do not match, then the system is not been fully mapped *(as far as Spansh knows, how much a system has been mapped according to the game is not relevant)*
+- The date the system was last updated - if it was prior to when Odyssey was released, May 19th 2021, Spansh will not know if some bodies are landable and/or have bio signals.
+
+### Updating Raven Colonial bodies from Spansh
+
+If you find Spansh has better information than Raven Colonial, you can easily manually re-import body data by hitting `Import bodies` from the `Add` sub-menu:
+
+<img width="283" height="223" alt="image" src="https://github.com/user-attachments/assets/8c57f577-3bf4-4109-b5d9-2b65e58c5c40" />
+
+
+### Updating Spansh body data
+
+If you find that Spansh is missing body data, you can update it by:
+- Make sure you are running an EDDN client like [EDMC](https://github.com/EDCD/EDMarketConnector/wiki) or [EDDiscovery](https://github.com/EDDiscovery/EDDiscovery/wiki), and their settings are configured to be uploading to EDDN.
+- FSS the whole system. *(No need for DSS at this point)*
+  - Spansh usually needs only a few minutes to receive and process fresh data. *(The search indexer needs a few hours to update, but the page linked from Raven Colonial will update faster than that)*
+- Once you see Spansh has updated, use `Import bodies` from the `add` sub-menu (see [above](#Updating-Raven-Colonial-bodies-from-Spansh))
+
+- **NOTE:** the game will not allow you to FSS a system twice. If you already FSS'd a system, there are some options you can try:
+  - If you need just a few bodies, you can try DSS'ing them.
+  - Ask a friend, running an EDDN client, to FSS the system
+  - If the system has a Nav Beacon *(which needs the primary port to be built)*, scanning the Nav Beacon will generate fresh journal entries that will do the trick.
+
+### If all else fails...
+
+There is a fall-back mechanism built into SrvSurvey that can update Raven Colonial directly. *(This bypasses EDDN. It is better for our community that EDDN is fed accurate information, but if nothing else works - this will get you unblocked)*
+
+Once you have fully FSS'd a system, hit `Update system bodies` from the giant Colonize button:
+
+<img width="267" height="402" alt="image" src="https://github.com/user-attachments/assets/5acda042-8e0c-43af-be70-94a89cc7fdde" />
+
