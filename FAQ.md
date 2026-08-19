@@ -161,7 +161,7 @@ When looking at Spansh you want to pay attention to:
 
 <img width="770" height="165" alt="image" src="https://github.com/user-attachments/assets/06f59222-7b24-4ea4-82b1-7f5702eb7a34" />
 
-- The two numbers for bodies - if they do not match, then the system is not been fully mapped *(as far as Spansh knows, how much a system has been mapped according to the game is not relevant)*
+- The two numbers for bodies - if they do not match, then the system has not been fully mapped *(as far as Spansh knows, how much a system has been mapped according to the game is not relevant)*
 - The date the system was last updated - if it was prior to when Odyssey was released, May 19th 2021, Spansh will not know if some bodies are landable and/or have bio signals.
 
 ### Updating Raven Colonial bodies from Spansh
