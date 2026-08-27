@@ -1,6 +1,6 @@
 # Surveying Guardian Ruins
 
-**Whilst a little out dated, see SrvSurvey in action [with this video](https://photos.onedrive.com/share/A8DE3BF2C01304C4!312081?cid=A8DE3BF2C01304C4&authkey=!AOxR529bMUZbMmw&ithint=video&e=RZA90Y).**
+**Whilst a little out dated, see SrvSurvey in action [with this video](https://1drv.ms/v/c/8531e7d773d93b79/IQB5O9lz1-cxIICFawEAAAAAAbxxeURJoIbeOv0tWRNRJJQ?e=QGHb5G).**
 
 SrvSurvey adds a number of overlays to help navigate and survey Guardian Ruins and Structures:
 
